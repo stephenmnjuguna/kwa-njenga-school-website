@@ -112,23 +112,6 @@ section[id] {
 .skip-link:focus {
   transform: translateY(0);
 }
-.preview-banner {
-  background: #193c3c;
-  color: #fffaf1;
-  padding: 10px 0;
-  font:
-    10px/1.5 "DM Mono",
-    monospace;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-.preview-banner .container-wide {
-  display: block;
-}
-.preview-banner span span {
-  color: #f1c75d;
-  padding-inline: 8px;
-}
 .site-header {
   position: sticky;
   top: 0;
@@ -209,7 +192,7 @@ section[id] {
 }
 .desktop-nav a:hover,
 .desktop-nav a:focus-visible {
-  border-bottom-color: #c45f43;
+  border-bottom-color: #255c78;
 }
 .header-action {
   display: inline-flex;
@@ -1065,9 +1048,6 @@ section[id] {
   .container-wide {
     width: min(100% - 36px, 1320px);
   }
-  .preview-banner {
-    font-size: 9px;
-  }
   .header-inner {
     min-height: 76px;
   }
@@ -1223,7 +1203,7 @@ section[id] {
   }
 }
 
-/* Motion-led still sequence. Both scenes are generated design concepts. */
+/* Two replaceable still scenes with a motion-safe fallback. */
 .hero {
   background: #f7f2e9;
 }
@@ -1344,7 +1324,7 @@ section[id] {
   display: flex;
   align-items: flex-end;
   gap: 30px;
-  border-top: 1px solid #ffffff72;
+  border-top: 1px solid #ffffff52;
   padding-top: 14px;
 }
 .hero-photo-caption {
@@ -1364,17 +1344,20 @@ section[id] {
 .hero-motion-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  justify-content: center;
   flex: 0 0 auto;
-  min-height: 36px;
-  padding: 6px 10px;
-  border: 1px solid #ffffffa8;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid #ffffff65;
   border-radius: 100px;
-  background: #0b282ab0;
+  background: #0b282a8c;
   color: #fffaf1;
   font: 10px/1.3 "DM Mono", monospace;
   letter-spacing: .02em;
+  backdrop-filter: blur(8px);
 }
+.hero-motion-toggle:focus-visible { outline: 3px solid #f1ca62; outline-offset: 3px; }
 .hero-motion-toggle:hover {
   background: #f1ca62;
   border-color: #f1ca62;
