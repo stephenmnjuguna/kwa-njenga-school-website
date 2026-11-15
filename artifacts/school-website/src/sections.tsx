@@ -1,5 +1,14 @@
+import { useState } from "react";
+import { Link } from "wouter";
 import { ArrowRight, ArrowUpRight, ExternalLink, MapPin } from "lucide-react";
-import { learningStages, location, media, reports, school } from "@/school-content";
+import { SchoolImage, StoryCards } from "@/page-components";
+import {
+  learningStages,
+  location,
+  media,
+  reports,
+  school,
+} from "@/school-content";
 
 function SourceLink({
   href,
@@ -32,7 +41,7 @@ export function Welcome() {
         <div className="welcome-copy">
           <p className="eyebrow section-label">Our school</p>
           <h2 id="welcome-title" className="display section-title">
-            Rooted in <em>Mukuru.</em>
+            Rooted in Mukuru.
             <br />
             Growing with its learners.
           </h2>
@@ -45,10 +54,9 @@ export function Welcome() {
             and junior years. Along the way, classrooms, creative work and
             community projects give learners different ways to take part.
           </p>
-          <a className="underlined-link" href="#learning">
-            Follow the learning journey{" "}
-            <ArrowRight size={16} aria-hidden="true" />
-          </a>
+          <Link className="underlined-link" href="/our-school">
+            Get to know the school <ArrowRight size={16} aria-hidden="true" />
+          </Link>
         </div>
         <figure className="editorial-photo welcome-photo">
           <img
@@ -82,7 +90,7 @@ export function Learning() {
         </div>
         <div className="learning-heading">
           <h2 id="learning-title" className="display section-title">
-            A path for <em>every stage.</em>
+            A path for every stage.
           </h2>
           <p>
             Three learning pathways, each with room to grow. Explore where your
@@ -90,7 +98,7 @@ export function Learning() {
           </p>
         </div>
         <div className="stage-list">
-          {learningStages.map((stage) => (
+          {learningStages.map((stage, index) => (
             <article
               className={`stage-card ${stage.className}`}
               key={stage.name}
@@ -110,21 +118,31 @@ export function Learning() {
                 </picture>
               </div>
               <div className="stage-content">
-                <div className="stage-index"><span>{stage.foot}</span></div>
+                <small className="media-note">
+                  Illustrative learning scene
+                </small>
+
                 <p className="stage-alias">{stage.alias}</p>
                 <h3 className="display">{stage.name}</h3>
                 {stage.gradeRange && (
                   <p className="stage-grade">{stage.gradeRange}</p>
                 )}
-                <p className="stage-line">{stage.line}</p>
+
                 <p className="stage-copy">{stage.description}</p>
-                <a
-                  href="#visit"
+                <Link
+                  href={
+                    [
+                      "/learning/ecde",
+                      "/learning/primary",
+                      "/learning/junior-school",
+                    ][index]
+                  }
                   className="stage-link"
-                  aria-label={`${stage.name}: ${stage.action.toLowerCase()}`}
+                  aria-label={`Explore ${stage.name}`}
                 >
-                  {stage.action} <ArrowUpRight size={16} aria-hidden="true" />
-                </a>
+                  Explore this stage{" "}
+                  <ArrowUpRight size={16} aria-hidden="true" />
+                </Link>
               </div>
             </article>
           ))}
@@ -134,110 +152,86 @@ export function Learning() {
   );
 }
 
+export function LearningAction() {
+  return (
+    <section className="section action-section">
+      <div className="container-wide action-grid">
+        <div className="action-intro">
+          <p className="eyebrow section-label">Learning in action</p>
+          <h2 className="display section-title">
+            A story opens
+            <br />a world of ideas.
+          </h2>
+          <p>
+            Listening, talking, puzzling things out. In NABU's 2023 visit, a
+            Kiswahili story became the starting point for group word games with
+            Grade 2 and Grade 5 learners.
+          </p>
+          <Link className="underlined-link" href="/stories/reading-together">
+            Inside the reading visit <ArrowUpRight size={16} />
+          </Link>
+        </div>
+        <SchoolImage
+          image={media.reading}
+          caption="Generated reading illustration; not a photograph of the NABU visit."
+        />
+      </div>
+    </section>
+  );
+}
 export function SchoolLife() {
   return (
-    <section
-      id="school-life"
-      className="section life-section"
-      aria-labelledby="life-title"
-    >
+    <section id="school-life" className="section life-section">
       <div className="container-wide">
         <div className="life-heading">
           <p className="eyebrow section-label">Life at school</p>
-          <h2 id="life-title" className="display section-title">
-            The day is more than <em>a timetable.</em>
+          <h2 className="display section-title">
+            Together is part
+            <br />
+            of the learning.
           </h2>
           <p>
-            Shared stories, creative work and games bring the school day to life.
+            From shared classroom discoveries to moments that bring the
+            community together.
           </p>
         </div>
-        <div className="life-layout">
-          <figure className="editorial-photo life-photo">
-            <img
-              src={media.primaryLearning.src}
-              alt={media.primaryLearning.alt}
-              loading="lazy"
-              width={media.primaryLearning.width}
-              height={media.primaryLearning.height}
+        <div className="life-photo-pair">
+          <SchoolImage
+            image={media.learners2025}
+            caption="Learners at the classroom commissioning, 2025 / U.S. Embassy Nairobi / DVIDS"
+          />
+          <div>
+            <SchoolImage
+              image={media.classrooms2025}
+              caption="More space for learning, 2025 / U.S. Embassy Nairobi / DVIDS"
             />
-            <figcaption>
-              <span>Learning together</span>
-              <span>Illustrative image; school photography to follow</span>
-            </figcaption>
-          </figure>
-          <div className="life-topics">
-            <article>
-              <span>Reading</span>
-              <h3>Reading and understanding</h3>
-              <p>
-                In a NABU visit, Grade 2 and Grade 5 learners shared a Kiswahili
-                story, then explored it through group word games.
-              </p>
-              <SourceLink href={reports.nabu}>Read the NABU story</SourceLink>
-            </article>
-            <article>
-              <span>Creative work</span>
-              <h3>Art with a purpose</h3>
-              <p>
-                Kwa Njenga pupils used art to explore cleaner air in a project
-                reported by the University of Liverpool in 2023.
-              </p>
-              <SourceLink href={reports.liverpool}>Read the report</SourceLink>
-            </article>
+            <h3 className="display">A place to take part.</h3>
+            <p>
+              Explore documented stories of reading, art and school community.
+            </p>
+            <Link className="underlined-link" href="/school-life">
+              Explore school life <ArrowUpRight size={16} />
+            </Link>
           </div>
         </div>
       </div>
     </section>
   );
 }
-
 export function Community() {
   return (
-    <section
-      id="community"
-      className="section community-section"
-      aria-labelledby="community-title"
-    >
+    <section id="community" className="section community-section">
       <div className="container-wide">
         <div className="community-heading">
-          <p className="eyebrow">School & community</p>
-          <h2 id="community-title" className="display section-title">
-            Building a place to <em>learn together.</em>
+          <p className="eyebrow">News & Community</p>
+          <h2 className="display section-title">
+            Learning. Creating. Growing together.
           </h2>
-          <p>
-            Learners, families and partners marked a new chapter for the school
-            when its classroom expansion was completed in 2025.
-          </p>
+          <Link className="underlined-link" href="/stories">
+            All community stories <ArrowUpRight size={16} />
+          </Link>
         </div>
-        <div className="community-cards">
-          <article className="community-card">
-            <img className="community-photo" src={media.learners2025.src} alt="" loading="lazy" width={media.learners2025.width} height={media.learners2025.height} />
-            <span>School community / April 2025</span>
-            <h3 className="display">A day shared by the school.</h3>
-            <p>
-              Learners, educators and community members gathered to mark the
-              completed classroom expansion.
-            </p>
-            <SourceLink href="https://www.dvidshub.net/image/9227645/massachusetts-national-guard-expands-nairobi-school-marks-10-year-partnership-with-kenya">View the 2025 photo</SourceLink>
-          </article>
-          <article className="community-card">
-            <img
-              className="community-photo"
-              src={media.classrooms2025.src}
-              alt=""
-              loading="lazy"
-              width={media.classrooms2025.width}
-              height={media.classrooms2025.height}
-            />
-            <span>Space for learning / April 2025</span>
-            <h3 className="display">New classrooms for the school.</h3>
-            <p>
-              Eight classrooms and three ablution blocks were handed over in
-              April 2025, according to Kenya News Agency.
-            </p>
-            <SourceLink href={reports.kna}>Kenya News Agency report</SourceLink>
-          </article>
-        </div>
+        <StoryCards compact />
       </div>
     </section>
   );
@@ -254,15 +248,15 @@ export function Visit() {
         <div>
           <p className="eyebrow">For parents & guardians</p>
           <h2 id="visit-title" className="display section-title">
-            Make your next step <em>a clear one.</em>
+            Make your next step a clear one.
           </h2>
           <p className="visit-intro">
             Choosing a school begins with a conversation. Ask the school office
             about current places, admissions and a suitable time to visit.
           </p>
-          <a className="button button-light" href="#contact">
+          <Link className="button button-light" href="/contact">
             Find the school <ArrowUpRight size={18} aria-hidden="true" />
-          </a>
+          </Link>
         </div>
         <div className="visit-list" aria-label="Planning your visit">
           <div>
@@ -293,7 +287,8 @@ export function Visit() {
 }
 
 export function Contact() {
-  const { phone, email, gateAddress, visitingHours } = school.contact;
+  const [mapVisible, setMapVisible] = useState(true);
+  const { phone, phoneInternational, email, admissionsEmail, gateAddress, visitingHours } = school.contact;
   return (
     <section
       id="contact"
@@ -308,7 +303,8 @@ export function Contact() {
           </h2>
           <p className="contact-intro">
             {school.name} is in {school.locality}, {school.city}. Explore the
-            area below and confirm the entrance with the school before travelling.
+            area below and confirm the entrance with the school before
+            travelling.
           </p>
         </div>
         <div className="contact-panel">
@@ -318,24 +314,70 @@ export function Contact() {
           {visitingHours && <p>{visitingHours}</p>}
           {phone && (
             <p>
-              <a href={`tel:${phone.replace(/[^+\d]/g, "")}`}>{phone}</a>
+              <span className="contact-label">Telephone</span>
+              <a className="contact-phone" href={`tel:${phoneInternational}`}>{phone}</a>
             </p>
           )}
           {email && (
             <p>
-              <a href={`mailto:${email}`}>{email}</a>
+              <span className="contact-label">General enquiries</span>
+              <span className="contact-email">{email}</span>
             </p>
           )}
+          <p><span className="contact-label">Admissions</span><span className="contact-email">{admissionsEmail}</span></p>
           <div className="school-map">
-            <iframe title="Map of the Mukuru kwa Njenga area around the school" src={location.mapEmbed} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+            {mapVisible ? (
+              <iframe
+                title="Map of the Mukuru kwa Njenga area around the school"
+                src={location.mapEmbed}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            ) : (
+              <div className="map-preview">
+                <MapPin size={36} aria-hidden="true" />
+                <p className="eyebrow">Mukuru kwa Njenga</p>
+                <h4 className="display">Find us in Nairobi.</h4>
+                <p>
+                  Area guide only. Confirm the visitor entrance before
+                  travelling.
+                </p>
+                <button
+                  className="button button-dark"
+                  onClick={() => setMapVisible(true)}
+                >
+                  Load area map
+                </button>
+              </div>
+            )}
             <div className="map-fallback">
               <span>Mukuru kwa Njenga, Nairobi</span>
-              <a href="https://www.openstreetmap.org/node/949597323" target="_blank" rel="noopener noreferrer">Open area map <ArrowUpRight size={14} aria-hidden="true" /></a>
+              <a
+                href={location.mapsSearch}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open area map <ArrowUpRight size={14} aria-hidden="true" />
+              </a>
             </div>
           </div>
           <div className="map-actions">
-            <a className="button map-directions" href={location.directions} target="_blank" rel="noopener noreferrer">Get Directions <ArrowUpRight size={17} aria-hidden="true" /></a>
-            <a className="underlined-link" href={location.mapsSearch} target="_blank" rel="noopener noreferrer">Open in Google Maps <ArrowUpRight size={16} aria-hidden="true" /></a>
+            <a
+              className="button map-directions"
+              href={location.directions}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get Directions <ArrowUpRight size={17} aria-hidden="true" />
+            </a>
+            <a
+              className="underlined-link"
+              href={location.mapsSearch}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open in Google Maps <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
           </div>
         </div>
       </div>
@@ -348,23 +390,30 @@ export function Footer() {
     <footer className="site-footer">
       <div className="container-wide footer-grid">
         <div>
-          <a className="footer-brand" href="#top">
+          <Link className="footer-brand" href="/">
             {school.name}
             <span>.</span>
-          </a>
+          </Link>
           <p>
             {school.locality}, {school.city}
             <br />
             Learning, school life and community.
           </p>
+          <div className="footer-contacts">
+            <a href={`tel:${school.contact.phoneInternational}`}>{school.contact.phone}</a>
+            <span>{school.contact.email}</span>
+            <span>{school.contact.admissionsEmail}</span>
+          </div>
         </div>
         <nav aria-label="Footer navigation">
-          <a href="#welcome">Our school</a>
-          <a href="#learning">Learning stages</a>
-          <a href="#school-life">School life</a>
-          <a href="#community">Community</a>
-          <a href="#visit">Visiting</a>
-          <a href="#contact">Find us</a>
+          <Link href="/learning/ecde">Pre-Primary / ECDE</Link>
+          <Link href="/learning/junior-school">Junior School</Link>
+          <Link href="/our-school">Our school</Link>
+          <Link href="/learning/primary">Learning stages</Link>
+          <Link href="/school-life">School life</Link>
+          <Link href="/stories">Community</Link>
+          <Link href="/contact">Visiting</Link>
+          <Link href="/contact">Find us</Link>
         </nav>
       </div>
       <div className="container-wide footer-bottom">

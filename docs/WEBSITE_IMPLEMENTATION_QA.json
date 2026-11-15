@@ -1,0 +1,17 @@
+{
+  "routeChecks": 65,
+  "checks": 96,
+  "errors": [],
+  "screenshots": 26,
+  "artifactDirectory": "F:\\WebProjects\\website-visual-research\\kwa-website-implementation",
+  "backNavigation": [
+    {
+      "name": "Back restores scroll",
+      "passed": true,
+      "detail": {
+        "y": 7585,
+        "path": "/"
+      }
+    }
+  ]
+}
