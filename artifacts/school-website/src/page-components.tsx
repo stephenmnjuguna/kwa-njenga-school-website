@@ -97,8 +97,14 @@ export function StoryCards({ compact = false }: { compact?: boolean }) {
           )}
           <div className="news-copy">
             <p className="eyebrow">
-              {story.category} /{" "}
-              {story.date ? <time dateTime={story.date}>{story.dateLabel}</time> : story.dateLabel}
+              <span className="story-category">{story.category}</span>
+              <span className="story-date">
+                {story.date ? (
+                  <time dateTime={story.date}>{story.dateLabel}</time>
+                ) : (
+                  story.dateLabel
+                )}
+              </span>
             </p>
             <h3 className="display">
               <Link href={`/stories/${story.slug}`}>{story.title}</Link>

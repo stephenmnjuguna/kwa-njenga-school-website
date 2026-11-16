@@ -22,7 +22,6 @@ import { media, school } from "@/school-content";
 import {
   Welcome,
   Learning,
-  LearningAction,
   SchoolLife,
   Community,
   Visit,
@@ -91,7 +90,7 @@ function Header() {
     </Link>
   );
   return (
-    <header ref={header} className="site-header" id="top">
+    <header ref={header} className="site-header">
       <div className="container-wide header-inner">
         <Link href="/" className="brand" aria-label="Kwa Njenga School home">
           <span className="brand-copy">
@@ -222,21 +221,21 @@ function Hero() {
         <div className="hero-vignette" aria-hidden="true" />
         <div className="container-wide hero-inner">
           <div className="hero-copy">
-            <p className="hero-school-name">{school.name}</p>
-            <p className="eyebrow hero-eyebrow">Mukuru kwa Njenga · Nairobi</p>
-            <h1 id="hero-title" className="display">
-              Every stage.<br />One <em>school.</em>
-            </h1>
+            <h1 id="hero-title" className="display">KWA NJENGA SCHOOL</h1>
+            <p className="hero-tagline display">From First Steps to New Horizons.</p>
             <p className="hero-intro">
-              A community of learners, growing through discovery, creativity and shared experiences.
+              Discover a school community where children learn through
+              exploration, creativity and shared experiences.
             </p>
             <div className="hero-actions">
-              <Link className="button button-light" href="/our-school">
-                Explore Our School <ArrowUpRight size={18} aria-hidden="true" />
-              </Link>
-              <a className="button hero-secondary" href="#learning">
-                Discover Our Learning <ArrowUpRight size={17} aria-hidden="true" />
+              <a className="button button-light" href="#learning">
+                Explore Our Learning{" "}
+                <ArrowUpRight size={18} aria-hidden="true" />
               </a>
+              <Link className="button hero-secondary" href="/our-school">
+                Discover Our School{" "}
+                <ArrowUpRight size={17} aria-hidden="true" />
+              </Link>
             </div>
           </div>
           <div className="hero-bottom">
@@ -271,7 +270,6 @@ function Home() {
       <Hero />
       <Welcome />
       <Learning />
-      <LearningAction />
       <SchoolLife />
       <Community />
       <Visit />
@@ -296,7 +294,12 @@ function Layout({ children }: { children: ReactNode }) {
     const onPop = (event: PopStateEvent) => {
       // Native section anchors also emit popstate. Let the browser scroll to
       // those anchors instead of restoring a saved route position over them.
-      if (window.location.hash && window.location.pathname === lastPath.current) return;
+      if (
+        window.location.hash &&
+        window.location.pathname === lastPath.current &&
+        typeof event.state?.schoolScrollY !== "number"
+      )
+        return;
       clearTimeout(timer);
       const top = event.state?.schoolScrollY ?? 0;
       restoring.current = top;
@@ -372,8 +375,20 @@ function Layout({ children }: { children: ReactNode }) {
     });
     return () => cancelAnimationFrame(frame);
   }, [path]);
+  useEffect(() => {
+    if (!window.location.hash) return;
+    const timer = window.setTimeout(() => {
+      // Wouter can commit before the native popstate listener runs. Check
+      // again when the deferred anchor scroll runs so it cannot undo Back.
+      if (typeof history.state?.schoolScrollY === "number") return;
+      document
+        .getElementById(decodeURIComponent(window.location.hash.slice(1)))
+        ?.scrollIntoView({ behavior: "instant" });
+    }, 120);
+    return () => window.clearTimeout(timer);
+  }, [path]);
   return (
-    <div className="site-shell">
+    <div className="site-shell" id="top">
       <a className="skip-link" href="#main">
         Skip to content
       </a>

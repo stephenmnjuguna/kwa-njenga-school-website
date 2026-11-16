@@ -1,0 +1,81 @@
+/* Shared type scale. Instrument Serif has one real weight; keep it at 400. */
+:root {
+  --type-section: clamp(34px, 3.75vw, 54px);
+  --type-card: clamp(28px, 2.5vw, 36px);
+  --type-body: clamp(16px, 1.2vw, 18px);
+  --type-small: 13px;
+}
+body { font-size: var(--type-body); line-height: 1.75; }
+.display { line-height: 1.12; letter-spacing: -.03em; }
+.section-title, .welcome-copy h2, .learning-heading h2, .community-heading h2,
+.heritage-narrative h2, .community-initiative h2, .editorial-intro h2,
+.place-grid h2, .history-section h2, .next-step h2 {
+  font-size: var(--type-section); line-height: 1.12;
+}
+.hero h1 { font-size: clamp(40px, 6.5vw, 94px); line-height: 1.08; }
+.page-hero h1 { font-size: clamp(38px, 5vw, 72px); line-height: 1.1; }
+.stage-content h3, .news-copy h3, .topic-grid h3,
+.practice-notes h3, .history-list h3 { font-size: var(--type-card); line-height: 1.16; }
+.news-featured h3, .life-story-copy h3 { font-size: clamp(30px, 3vw, 44px); line-height: 1.14; }
+.stage-copy, .news-copy > p:not(.eyebrow), .practice-notes p,
+.history-list p, .hero-intro, .welcome-copy > p:not(.eyebrow),
+.life-story-copy p:not(.eyebrow), .life-heading > p:last-child {
+  font-size: var(--type-body); line-height: 1.8;
+}
+.welcome-copy .welcome-lead { font-size: clamp(20px, 1.6vw, 23px); }
+.article-body > p:not(.eyebrow) { font-size: clamp(17px, 1.3vw, 19px); line-height: 1.85; }
+.eyebrow, .section-label, .news-copy .eyebrow, .stage-alias {
+  font-size: 12px; line-height: 1.6; letter-spacing: .07em;
+}
+.news-copy .story-date { text-transform: none; letter-spacing: 0; font-size: var(--type-small); }
+.school-image figcaption, .editorial-photo figcaption, .news-card .school-image figcaption,
+.stage-content .media-note, .hero-photo-caption { font-size: 12px; line-height: 1.6; }
+.stage-alias { text-transform: none; letter-spacing: .02em; }
+.desktop-nav a, .desktop-nav button, .header-action { font-size: 14px; line-height: 1.5; }
+.button, .underlined-link, .stage-link { font-size: 14px; line-height: 1.6; }
+.brand-copy small { font-size: 12px; letter-spacing: .02em; }
+.breadcrumb, .activity-navigation, .life-end { font-size: var(--type-small); }
+
+/* Retain the split contact composition, with readable labels and quieter links. */
+.visit-contact .eyebrow { font-size: 12px; letter-spacing: .07em; }
+.visit-contact-title { font-size: var(--type-section); line-height: 1.1; }
+.visit-contact-intro { font-size: 16px; line-height: 1.8; }
+.visit-contact-details dt { font-size: 13px; letter-spacing: .02em; }
+.visit-contact-details a { font-size: clamp(14px, 1.15vw, 16px); min-height: 44px; }
+.visit-contact-details .visit-phone { font-size: 24px; }
+.visit-contact-note { font-size: 14px; line-height: 1.7; }
+.visit-contact-links { gap: 24px; }
+.visit-contact-links > div { min-width: 0; }
+.visit-contact-links h3 {
+  font-size: 14px; line-height: 1.5; font-weight: 700; text-transform: none;
+  letter-spacing: 0; margin-bottom: 10px;
+}
+.visit-contact-links a { font-size: 14px; line-height: 1.6; min-height: 44px; border-bottom: 1px solid #142c4e18; }
+.visit-map-top > span:last-child, .visit-map-marker, .visit-map-marker small { font-size: 12px; }
+.visit-map-heading { font-size: clamp(30px, 3vw, 42px); line-height: 1.15; }
+.visit-arrival-note, .visit-map-unavailable > span { font-size: 14px; line-height: 1.75; }
+.visit-map-actions a { font-size: 14px; }
+.visit-map-credit { font-size: 12px; }
+
+/* Compact closing signature: contact information belongs in the section above. */
+.site-footer { padding: 32px 0 16px; }
+.footer-grid { align-items: center; gap: 24px; padding-bottom: 22px; }
+.footer-brand { display: inline-block; font-size: clamp(28px, 2.4vw, 34px); line-height: 1.2; }
+.footer-grid p { font: 13px/1.7 "Manrope", Arial, sans-serif; color: #d6e1ef; margin: 8px 0 0; }
+.footer-grid nav { display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 14px; font-weight: 500; }
+.footer-grid nav a, .footer-bottom a { display: inline-flex; align-items: center; min-height: 44px; }
+.footer-bottom {
+  align-items: center; gap: 8px 24px; padding-top: 10px;
+  font: 13px/1.6 "Manrope", Arial, sans-serif; color: #d6e1ef;
+  text-transform: none; letter-spacing: 0;
+}
+@media (max-width: 700px) {
+  :root { --type-section: clamp(30px, 8.8vw, 38px); --type-card: clamp(28px, 7.7vw, 32px); }
+  .hero h1 { font-size: clamp(38px, 10.8vw, 64px); }
+  .hero-tagline { font-size: clamp(24px, 6.5vw, 30px); }
+  .footer-grid { align-items: flex-start; gap: 18px; }
+  .footer-grid nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 0 24px; }
+  .footer-bottom { flex-direction: row; flex-wrap: wrap; justify-content: space-between; }
+  .visit-contact-links { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .visit-map-top { flex-wrap: wrap; gap: 4px 16px; }
+}

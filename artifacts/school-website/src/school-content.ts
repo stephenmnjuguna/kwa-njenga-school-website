@@ -87,7 +87,7 @@ export const media: Record<string, SchoolMedia> = {
 
 export const learningStages = [
   {
-    name: "Pre-Primary",
+    name: "Pre-Primary / ECDE",
     alias: "ECDE / early years",
     line: "A place to begin.",
     description:
@@ -125,6 +125,8 @@ export const learningStages = [
 ];
 
 export const reports = {
+  history:
+    "https://www.mercymukuru.co.ke/wp-content/uploads/2025/08/MPC-February-Newsletter-2025.pdf",
   nabu: "https://www.nabu.org/news/nabu-team-s-kwa-njenga-school-visit",
   rockefeller:
     "https://www.rockefellerfoundation.org/news-and-insights/deep-dive-series/in-earth-engaged-classrooms-teachers-are-shaping-tomorrows-stewards/kenya-third-graders-improve-waste-management-while-alleviating-hunger/",
@@ -132,6 +134,72 @@ export const reports = {
     "https://news.liverpool.ac.uk/2023/06/08/pupils-at-kenyan-schools-create-art-for-cleaner-air/",
   kna: "https://www.kenyanews.go.ke/kwa-njenga-primary-school-receives-us-funded-facelift/",
 };
+
+/** Activity details supplied firsthand by the developer in the editorial brief.
+ * Image slots are illustrative until approved documentary media is supplied. */
+export const activityMedia: Record<string, SchoolMedia> = {
+  numeracy: {
+    src: "/activity-numeracy.webp",
+    webp: null,
+    alt: "Illustrative close-up of children counting bottle caps on a paper ten-frame.",
+    width: 1536,
+    height: 1024,
+  },
+  voices: {
+    src: "/activity-voices.webp",
+    webp: null,
+    alt: "Illustrative scene of children rehearsing a song and expressive performance together.",
+    width: 1536,
+    height: 1024,
+  },
+  chess: {
+    src: "/activity-chess.webp",
+    webp: null,
+    alt: "Illustrative scene of children considering a move on a chessboard together.",
+    width: 1536,
+    height: 1024,
+  },
+  play: {
+    ...media.earlyLearning,
+    src: "/early-learning-concept.jpg",
+    alt: "Generated illustration of children exploring wooden blocks and paper shapes.",
+    width: 1122,
+    height: 1402,
+  },
+};
+
+export const heritage = [
+  {
+    date: "1991",
+    title: "Classrooms built around a community's need.",
+    copy: "The Sisters of Mercy, supported by Child Aid Ireland and Fr Pat O'Toole, developed the classrooms that became Mukuru Kwa Njenga Primary School.",
+    href: "/our-school",
+  },
+  {
+    date: "June 2023",
+    title: "Stories shared. Ideas expressed.",
+    copy: "A NABU literacy visit brought learners together around a Kiswahili story and word games. In the same year, pupils explored cleaner air through art.",
+    href: "/stories/reading-together",
+  },
+  {
+    date: "April 2025",
+    title: "More room to learn.",
+    copy: "Eight classrooms and three ablution blocks were commissioned, expanding the school's learning environment.",
+    href: "/stories/classroom-expansion",
+  },
+  {
+    date: "2025–2026",
+    title: "Everyday learning, shaped together.",
+    copy: "ECDE teaching brought play, tactile materials and early number experiences into the classroom. Teachers, parents and partners contributed to classroom painting and the acquisition of tables.",
+    href: "/school-life#community-initiatives",
+  },
+  {
+    date: "2026",
+    title: "A new move in school life.",
+    copy: "A chess initiative introduced another space for strategy, concentration and learning with others.",
+    href: "/school-life#chess",
+  },
+];
 
 /** Approximate researched school coordinates; confirm the visitor entrance before launch. */
 export const location = {
@@ -154,8 +222,10 @@ export const stories = [
     dateLabel: "From the school archive",
     category: "Environment & discovery",
     image: media.juniorLearning,
-    caption: "Illustrative learning scene; not a photograph of the garden project.",
-    summary: "Discarded bottles became vegetable planters as learners explored practical answers to waste and food insecurity.",
+    caption:
+      "Illustrative learning scene; not a photograph of the garden project.",
+    summary:
+      "Discarded bottles became vegetable planters as learners explored practical answers to waste and food insecurity.",
     paragraphs: [
       "The Rockefeller Foundation describes a project led by educator Esther Gacigi in which third-graders collected discarded bottles and reused them to grow vegetables. The garden connected lessons about climate change with waste and food challenges in their community.",
       "With help from parents and older pupils, the learners grew vegetables including spinach, collard greens and carrots. Earth Cubs independently links Gacigi and this gardening work to Kwa Njenga Primary School during her 2022–2023 Teach for Kenya fellowship.",
@@ -164,7 +234,10 @@ export const stories = [
     source: reports.rockefeller,
     sourceName: "The Rockefeller Foundation",
     relatedSources: [
-      { name: "Earth Cubs: Esther Gacigi's climate education work", href: "https://earthcubs.com/diary/teacher-superheroes" },
+      {
+        name: "Earth Cubs: Esther Gacigi's climate education work",
+        href: "https://earthcubs.com/diary/teacher-superheroes",
+      },
       { name: "NABU: Esther Gacigi at Kwa Njenga", href: reports.nabu },
     ],
   },
@@ -194,9 +267,9 @@ export const stories = [
     date: "2023-06-30",
     dateLabel: "30 June 2023",
     category: "Reading & language",
-    image: media.primaryLearning,
+    image: media.reading,
     caption:
-      "Generated learning illustration; not a photograph of the reported visit.",
+      "Generated reading illustration; not a photograph of the reported NABU visit.",
     summary:
       "A NABU visit brought Kiswahili storytelling, word puzzles and group games into the classroom.",
     paragraphs: [
@@ -213,7 +286,8 @@ export const stories = [
     dateLabel: "8 June 2023",
     category: "Art & community",
     image: media.learners2025,
-    caption: "School community at the 2025 commissioning; not the 2023 art activity. U.S. Embassy Nairobi / DVIDS.",
+    caption:
+      "School community at the 2025 commissioning; not the 2023 art activity. U.S. Embassy Nairobi / DVIDS.",
     summary:
       "Pupils used drawing to explore the importance of cleaner air in their community.",
     paragraphs: [
