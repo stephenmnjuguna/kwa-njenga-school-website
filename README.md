@@ -1,4 +1,4 @@
-# Kwa Njenga School — Codex-ready source handoff
+# Kwa Njenga School
 
 **Status: development prototype. Not approved for public launch.** This package retains the original Replit pnpm workspace so its existing code can be audited and improved locally. It is **not** a completed multi-page website and has not been redeployed.
 
