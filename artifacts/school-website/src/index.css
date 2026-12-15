@@ -46,6 +46,7 @@ body {
 button,
 a {
   -webkit-tap-highlight-color: transparent;
+  transition: color .18s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease;
 }
 button {
   font: inherit;
@@ -205,9 +206,7 @@ section[id] {
   border-radius: 999px;
   padding: 12px 15px;
   margin-left: 4px;
-  transition:
-    background 0.2s ease,
-    color 0.2s ease;
+  transition: color .18s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease;
 }
 .header-action:hover {
   background: #193c3c;
@@ -290,9 +289,7 @@ section[id] {
   font-size: 12px;
   line-height: 1.4;
   font-weight: 800;
-  transition:
-    transform 0.2s ease,
-    background 0.2s ease;
+  transition: color .18s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease;
 }
 .button:hover {
   transform: translateY(-2px);
@@ -494,7 +491,7 @@ section[id] {
   gap: 18px;
   padding: 32px 28px 30px 0;
   border-right: 1px solid #ffffff2c;
-  transition: background 0.2s ease;
+  transition: color .18s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease;
 }
 .step-link + .step-link {
   padding-left: 27px;
@@ -1180,6 +1177,13 @@ section[id] {
   html {
     scroll-behavior: auto;
   }
+  a, button, .header-action, .step-link, .pathway-card, .source-list a {
+    transition: none !important;
+    animation: none !important;
+  }
+  .button:hover, .step-link:hover, .pathway-card:hover {
+    transform: none;
+  }
 }
 
 /* Keep all text on the clay learning card above a 4.5:1 contrast ratio. */
@@ -1394,11 +1398,11 @@ section[id] {
 .step-link,
 .pathway-card,
 .source-list a {
-  transition: transform .25s ease, background .25s ease, color .25s ease;
+  transition: color .18s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease;
 }
 .step-link:hover,
 .pathway-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-2px);
 }
 @media (max-width: 820px) {
   .hero-stage { min-height: 690px; }

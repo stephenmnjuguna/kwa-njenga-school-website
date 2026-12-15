@@ -247,6 +247,7 @@ button:focus-visible {
 .life-voices .school-image img {
   aspect-ratio: 1.6;
   object-position: center 38%;
+  transition: transform .35s ease;
 }
 .life-chess {
   padding-top: 24px;
@@ -254,6 +255,20 @@ button:focus-visible {
 .life-chess .school-image img {
   aspect-ratio: 1.5;
   object-position: 45% center;
+  transition: transform .35s ease;
+}
+.life-voices,
+.life-chess {
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.life-voices:hover,
+.life-chess:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(20, 44, 78, .14);
+}
+.life-voices:hover .school-image img,
+.life-chess:hover .school-image img {
+  transform: scale(1.03);
 }
 .life-story-copy {
   padding-top: 16px;
@@ -292,6 +307,11 @@ button:focus-visible {
   display: flex;
   flex-direction: column;
   background: #fffcf5;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.news-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(20, 44, 78, .14);
 }
 .news-featured {
   display: grid;
@@ -508,6 +528,11 @@ button:focus-visible {
 }
 .next-step {
   background: var(--navy);
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.next-step:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(20, 44, 78, .14);
 }
 .next-step .eyebrow {
   color: #edcc7d;
@@ -688,6 +713,15 @@ button:focus-visible {
   *::before,
   *::after {
     transition-duration: 0s !important;
+  }
+  .news-card, .life-voices, .life-chess, .next-step,
+  .life-voices .school-image img, .life-chess .school-image img {
+    transition: none !important;
+    animation: none !important;
+  }
+  .news-card:hover, .life-voices:hover, .life-chess:hover, .next-step:hover,
+  .life-voices:hover .school-image img, .life-chess:hover .school-image img {
+    transform: none;
   }
 }
 /* Homepage consolidation: preserve the editorial composition and existing cards. */

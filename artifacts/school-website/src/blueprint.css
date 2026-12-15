@@ -298,6 +298,7 @@ p {
 .school-image {
   margin: 0;
   min-width: 0;
+  overflow: hidden;
 }
 .school-image picture {
   display: block;
@@ -364,6 +365,10 @@ p {
 }
 .news-card .school-image img {
   aspect-ratio: 3/2;
+  transition: transform .35s ease;
+}
+.news-card:hover .school-image img {
+  transform: scale(1.03);
 }
 .news-card .school-image figcaption {
   padding: 12px 24px 0;
@@ -958,6 +963,13 @@ button:focus-visible {
   .hero-light,
   .hero-motion-toggle {
     display: none;
+  }
+  .news-card .school-image img {
+    transition: none !important;
+    animation: none !important;
+  }
+  .news-card:hover .school-image img {
+    transform: none;
   }
 }
 
