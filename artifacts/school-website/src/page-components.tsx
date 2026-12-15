@@ -91,6 +91,7 @@ export function StoryCards({ compact = false }: { compact?: boolean }) {
         <article
           key={story.slug}
           className={`news-card ${index === 0 ? "news-featured" : ""}`}
+          style={{ ['--i' as string]: index }}
         >
           {story.image && (
             <SchoolImage image={story.image} caption={story.caption} />

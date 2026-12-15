@@ -92,6 +92,7 @@ export function Learning() {
           {learningStages.map((stage, index) => (
             <article
               className={`stage-card ${stage.className}`}
+              style={{ ['--i' as string]: index }}
               key={stage.name}
             >
               <div className="stage-media">
@@ -218,7 +219,7 @@ export function SchoolLife() {
           </p>
         </div>
         <div className="life-stories">
-          <article className="life-voices">
+          <article className="life-voices" style={{ ['--i' as string]: 0 }}>
             <SchoolImage
               image={activityMedia.voices}
               caption="Generated performance illustration; not a photograph of music-festival participation."
@@ -235,7 +236,7 @@ export function SchoolLife() {
               </Link>
             </div>
           </article>
-          <article className="life-chess">
+          <article className="life-chess" style={{ ['--i' as string]: 1 }}>
             <SchoolImage
               image={activityMedia.chess}
               caption="Generated chess illustration; not a photograph of the school's 2026 initiative."

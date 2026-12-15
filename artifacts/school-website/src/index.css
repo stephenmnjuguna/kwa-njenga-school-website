@@ -1185,9 +1185,15 @@ section[id] {
     transform: none;
   }
   .reveal-pending, .reveal-shown { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .stage-card, .news-card, .life-voices, .life-chess { animation: none !important; transform: none !important; opacity: 1 !important; }
 }
 .reveal-pending { opacity: 0; transform: translateY(12px); }
 .reveal-shown { opacity: 1; transform: translateY(0); transition: opacity .5s ease, transform .5s ease; }
+@keyframes reveal-card-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+.reveal-shown .stage-card, .reveal-shown .news-card, .reveal-shown .life-voices, .reveal-shown .life-chess { animation: reveal-card-in .45s ease both; animation-delay: calc(min(var(--i, 0), 5) * 80ms); }
 
 /* Keep all text on the clay learning card above a 4.5:1 contrast ratio. */
 .pathway-clay {
