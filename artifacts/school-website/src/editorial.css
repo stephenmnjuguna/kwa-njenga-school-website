@@ -240,17 +240,20 @@ button:focus-visible {
 }
 .life-stories {
   display: grid;
-  grid-template-columns: 1.13fr 1fr;
+  grid-template-columns: .9fr 1.1fr;
   gap: var(--space-composition);
   align-items: start;
 }
 .life-voices .school-image img {
-  aspect-ratio: 1.5;
+  aspect-ratio: 0.8;
   object-position: center 38%;
   transition: transform .35s ease;
 }
 .life-chess {
   padding-top: 24px;
+}
+@media (min-width: 701px) {
+  .life-chess { margin-top: 72px; }
 }
 .life-chess .school-image img {
   aspect-ratio: 1.5;
