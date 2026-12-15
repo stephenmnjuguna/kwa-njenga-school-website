@@ -240,7 +240,7 @@ button:focus-visible {
 }
 .life-stories {
   display: grid;
-  grid-template-columns: .9fr 1.1fr;
+  grid-template-columns: 1fr 1fr;
   gap: var(--space-composition);
   align-items: start;
 }
@@ -253,12 +253,13 @@ button:focus-visible {
   padding-top: 24px;
 }
 @media (min-width: 701px) {
-  .life-chess { margin-top: 72px; }
-  .life-stories { max-width: 820px; margin-inline: 120px 220px; }
-  .life-voices .school-image img { aspect-ratio: 1.0; }
+  .life-chess { margin-top: 0; padding-top: 0; }
+  .life-stories { max-width: 820px; margin-inline: 140px 200px; }
+  .life-voices .school-image img { aspect-ratio: 1.25; }
+  .life-chess .school-image img { aspect-ratio: 1.25; }
 }
 .life-chess .school-image img {
-  aspect-ratio: 1.5;
+  aspect-ratio: 1.25;
   object-position: 45% center;
   transition: transform .35s ease;
 }
