@@ -1187,13 +1187,13 @@ section[id] {
   .reveal-pending, .reveal-shown { opacity: 1 !important; transform: none !important; transition: none !important; }
   .stage-card, .news-card, .life-voices, .life-chess { animation: none !important; transform: none !important; opacity: 1 !important; }
 }
-.reveal-pending { opacity: 0; transform: translateY(12px); }
-.reveal-shown { opacity: 1; transform: translateY(0); transition: opacity .5s ease, transform .5s ease; }
+.reveal-pending { opacity: 0; transform: translateY(24px); }
+.reveal-shown { opacity: 1; transform: translateY(0); transition: opacity .75s cubic-bezier(0.16, 1, 0.3, 1), transform .75s cubic-bezier(0.16, 1, 0.3, 1); }
 @keyframes reveal-card-in {
-  from { opacity: 0; transform: translateY(14px); }
+  from { opacity: 0; transform: translateY(28px) scale(0.97); }
   to { opacity: 1; transform: none; }
 }
-.reveal-shown .stage-card, .reveal-shown .news-card, .reveal-shown .life-voices, .reveal-shown .life-chess { animation: reveal-card-in .45s ease backwards; animation-delay: calc(min(var(--i, 0), 5) * 80ms); }
+.reveal-shown .stage-card, .reveal-shown .news-card, .reveal-shown .life-voices, .reveal-shown .life-chess { animation: reveal-card-in .7s cubic-bezier(0.16, 1, 0.3, 1) backwards; animation-delay: calc(min(var(--i, 0), 5) * 110ms); }
 
 /* Keep all text on the clay learning card above a 4.5:1 contrast ratio. */
 .pathway-clay {
