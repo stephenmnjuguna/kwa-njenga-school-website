@@ -15,6 +15,7 @@ import {
   Link,
 } from "wouter";
 import { ErrorBoundary } from "@/components/error-boundary";
+import { Reveal } from "@/components/reveal";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { InteriorPage, StoryPage } from "@/interior-pages";
 import NotFound from "@/pages/not-found";
@@ -268,11 +269,21 @@ function Home() {
   return (
     <>
       <Hero />
-      <Welcome />
-      <Learning />
-      <SchoolLife />
-      <Community />
-      <Visit />
+      <Reveal>
+        <Welcome />
+      </Reveal>
+      <Reveal>
+        <Learning />
+      </Reveal>
+      <Reveal>
+        <SchoolLife />
+      </Reveal>
+      <Reveal>
+        <Community />
+      </Reveal>
+      <Reveal>
+        <Visit />
+      </Reveal>
     </>
   );
 }

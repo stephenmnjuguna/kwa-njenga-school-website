@@ -1184,7 +1184,10 @@ section[id] {
   .button:hover, .step-link:hover, .pathway-card:hover {
     transform: none;
   }
+  .reveal-pending, .reveal-shown { opacity: 1 !important; transform: none !important; transition: none !important; }
 }
+.reveal-pending { opacity: 0; transform: translateY(12px); }
+.reveal-shown { opacity: 1; transform: translateY(0); transition: opacity .5s ease, transform .5s ease; }
 
 /* Keep all text on the clay learning card above a 4.5:1 contrast ratio. */
 .pathway-clay {

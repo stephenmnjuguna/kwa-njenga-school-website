@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { ArrowUpRight } from "lucide-react";
 import { PageHero, SchoolImage, NextStep, StoryCards } from "@/page-components";
+import { Reveal } from "@/components/reveal";
 import { Contact, LearningAction } from "@/sections";
 import {
   media,
@@ -96,7 +97,12 @@ export function InteriorPage({ path }: { path: string }) {
           image={learning.stage.image}
           caption="Generated learning illustration; provisional school media."
         />
-        {path === "/learning/ecde" ? <LearningAction /> : (<>
+        {path === "/learning/ecde" ? (
+          <Reveal>
+            <LearningAction />
+          </Reveal>
+        ) : (<>
+        <Reveal>
         <section className="section container-wide">
           <div className="editorial-intro">
             <p className="eyebrow">The learner experience</p>
@@ -118,6 +124,7 @@ export function InteriorPage({ path }: { path: string }) {
             </Link>
           )}
         </section>
+        </Reveal>
         </>)}
         <section className="related-strip">
           <div className="container-wide">
@@ -144,6 +151,7 @@ export function InteriorPage({ path }: { path: string }) {
           image={media.classrooms2025}
           caption="Kwa Njenga's classroom block at the 2025 commissioning / U.S. Embassy Nairobi / DVIDS"
         />
+        <Reveal>
         <section className="section container-wide heritage-narrative">
           <div>
             <p className="eyebrow">Our beginnings / 1991</p>
@@ -171,6 +179,7 @@ export function InteriorPage({ path }: { path: string }) {
             </p>
           </div>
         </section>
+        </Reveal>
         <section className="section history-section">
           <div className="container-wide">
             <div className="history-heading">
@@ -263,6 +272,7 @@ export function InteriorPage({ path }: { path: string }) {
             </a>
           ))}
         </nav>
+        <Reveal>
         <section id="play" className="section container-wide place-grid">
           <SchoolImage
             image={activityMedia.play}
@@ -286,6 +296,7 @@ export function InteriorPage({ path }: { path: string }) {
             </Link>
           </div>
         </section>
+        </Reveal>
         <section id="voices" className="section voices-feature">
           <div className="container-wide place-grid">
             <div>
@@ -422,6 +433,7 @@ export function InteriorPage({ path }: { path: string }) {
           image={media.classrooms2025}
           caption="The 2025 classroom expansion / U.S. Embassy Nairobi / DVIDS"
         />
+        <Reveal>
         <section className="section container-wide">
           <div className="section-topline">
             <p className="eyebrow">From the archive</p>
@@ -430,6 +442,7 @@ export function InteriorPage({ path }: { path: string }) {
           <h2 className="display section-title archive-title">Stories from our community.</h2>
           <StoryCards />
         </section>
+        </Reveal>
         <NextStep title="Make your own connection.">
           Find the school and prepare for a conversation about your family's
           next step.
@@ -439,6 +452,7 @@ export function InteriorPage({ path }: { path: string }) {
   return (
     <>
       <Contact />
+      <Reveal>
       <section className="section container-wide">
         <div className="editorial-intro">
           <p className="eyebrow">Before you travel</p>
@@ -474,6 +488,7 @@ export function InteriorPage({ path }: { path: string }) {
           Explore the learning stages <ArrowUpRight size={16} />
         </Link>
       </section>
+      </Reveal>
     </>
   );
 }
