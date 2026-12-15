@@ -5,6 +5,11 @@ import { ErrorBoundary } from '@/components/error-boundary';
 
 import './index.css';
 import './sections.css';
+import './blueprint.css';
+import './branding.css';
+import './editorial.css';
+import './visit-contact.css';
+import './typography-footer.css';
 
 createRoot(document.getElementById('root')!, {
   // Keeps caught errors off reportError(), which would raise the dev overlay.
@@ -16,10 +21,3 @@ createRoot(document.getElementById('root')!, {
     <App />
   </ErrorBoundary>,
 );
-
-import './blueprint.css';
-import './branding.css';
-import './editorial.css';
-
-import './visit-contact.css';
-import './typography-footer.css';
