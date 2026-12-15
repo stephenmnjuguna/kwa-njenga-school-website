@@ -1,0 +1,656 @@
+{
+  "checks": [
+    {
+      "name": "1440 /",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 pathway arrangement",
+      "pass": true,
+      "detail": [
+        {
+          "x": 80,
+          "y": -3858.625,
+          "width": 410.65625
+        },
+        {
+          "x": 514.65625,
+          "y": -3858.625,
+          "width": 410.671875
+        },
+        {
+          "x": 949.328125,
+          "y": -3858.625,
+          "width": 410.65625
+        }
+      ]
+    },
+    {
+      "name": "1440 /our-school",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 /learning/ecde",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 /learning/primary",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 /learning/junior-school",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 /school-life",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 /stories",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 /contact",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 /stories/plastic-bottles-school-garden",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 /stories/classroom-expansion",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 /stories/reading-together",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 /stories/art-for-cleaner-air",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 /missing-page",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "1440 /stories/missing-story",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 pathway arrangement",
+      "pass": true,
+      "detail": [
+        {
+          "x": 20,
+          "y": -6297.859375,
+          "width": 350
+        },
+        {
+          "x": 20,
+          "y": -5757.640625,
+          "width": 350
+        },
+        {
+          "x": 20,
+          "y": -5217.421875,
+          "width": 350
+        }
+      ]
+    },
+    {
+      "name": "390 /our-school",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /learning/ecde",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /learning/primary",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /learning/junior-school",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /school-life",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /stories",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /contact",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /stories/plastic-bottles-school-garden",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /stories/classroom-expansion",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /stories/reading-together",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /stories/art-for-cleaner-air",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /missing-page",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "390 /stories/missing-story",
+      "pass": true,
+      "detail": {
+        "h1": 1,
+        "overflow": 0,
+        "broken": []
+      }
+    },
+    {
+      "name": "Programme link 0",
+      "pass": true
+    },
+    {
+      "name": "Programme link 1",
+      "pass": true
+    },
+    {
+      "name": "Programme link 2",
+      "pass": true
+    },
+    {
+      "name": "Hero learning CTA",
+      "pass": true
+    },
+    {
+      "name": "Hero school CTA",
+      "pass": true
+    },
+    {
+      "name": "Keyboard learning dropdown",
+      "pass": true
+    },
+    {
+      "name": "Dropdown Escape focus",
+      "pass": true
+    },
+    {
+      "name": "Hero pause",
+      "pass": true
+    },
+    {
+      "name": "Second cinematic scene",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion",
+      "pass": true
+    },
+    {
+      "name": "Skip link",
+      "pass": true
+    },
+    {
+      "name": "Back restores scroll",
+      "pass": true,
+      "detail": {
+        "y": 7008,
+        "state": {
+          "schoolScrollY": 7008
+        },
+        "path": "/"
+      }
+    },
+    {
+      "name": "Activity deep link",
+      "pass": true
+    },
+    {
+      "name": "Mobile learning navigation",
+      "pass": true
+    },
+    {
+      "name": "Mobile Escape focus",
+      "pass": true
+    },
+    {
+      "name": "Additional responsive 320 /",
+      "pass": true
+    },
+    {
+      "name": "Additional responsive 320 /our-school",
+      "pass": true
+    },
+    {
+      "name": "Additional responsive 320 /school-life",
+      "pass": true
+    },
+    {
+      "name": "Additional responsive 320 /contact",
+      "pass": true
+    },
+    {
+      "name": "Additional responsive 768 /",
+      "pass": true
+    },
+    {
+      "name": "Additional responsive 768 /our-school",
+      "pass": true
+    },
+    {
+      "name": "Additional responsive 768 /school-life",
+      "pass": true
+    },
+    {
+      "name": "Additional responsive 768 /contact",
+      "pass": true
+    },
+    {
+      "name": "Additional responsive 1100 /",
+      "pass": true
+    },
+    {
+      "name": "Additional responsive 1100 /our-school",
+      "pass": true
+    },
+    {
+      "name": "Additional responsive 1100 /school-life",
+      "pass": true
+    },
+    {
+      "name": "Additional responsive 1100 /contact",
+      "pass": true
+    },
+    {
+      "name": "Map fallback without external tiles",
+      "pass": true
+    },
+    {
+      "name": "Area map action",
+      "pass": true
+    },
+    {
+      "name": "Telephone action",
+      "pass": true
+    },
+    {
+      "name": "Contact emails preserved",
+      "pass": true
+    },
+    {
+      "name": "Get Directions",
+      "pass": true
+    },
+    {
+      "name": "Open in Google Maps",
+      "pass": true
+    }
+  ],
+  "routes": [
+    {
+      "width": 1440,
+      "route": "/",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/our-school",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/learning/ecde",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/learning/primary",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/learning/junior-school",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/school-life",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/stories",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/contact",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/stories/plastic-bottles-school-garden",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/stories/classroom-expansion",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/stories/reading-together",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/stories/art-for-cleaner-air",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/missing-page",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "route": "/stories/missing-story",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/our-school",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/learning/ecde",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/learning/primary",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/learning/junior-school",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/school-life",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/stories",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/contact",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/stories/plastic-bottles-school-garden",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/stories/classroom-expansion",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/stories/reading-together",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/stories/art-for-cleaner-air",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/missing-page",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "route": "/stories/missing-story",
+      "h1": 1,
+      "overflow": 0,
+      "broken": []
+    }
+  ],
+  "errors": [],
+  "layout": [
+    {
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "documentHeight": 7908,
+      "footerBottom": 7908.140625,
+      "headerWidth": 1440,
+      "footerWidth": 1440,
+      "containerWidth": 1280
+    },
+    {
+      "viewport": 390,
+      "documentWidth": 390,
+      "documentHeight": 11688,
+      "footerBottom": 11687.53125,
+      "headerWidth": 390,
+      "footerWidth": 390,
+      "containerWidth": 350
+    }
+  ]
+}

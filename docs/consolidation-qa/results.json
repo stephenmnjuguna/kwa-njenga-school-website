@@ -1,0 +1,338 @@
+[
+  {
+    "name": "1440 homepage section order",
+    "pass": true
+  },
+  {
+    "name": "1440 heading",
+    "pass": true
+  },
+  {
+    "name": "1440 overflow",
+    "pass": true
+  },
+  {
+    "name": "1440 two features",
+    "pass": true
+  },
+  {
+    "name": "1440 no homepage action",
+    "pass": true
+  },
+  {
+    "name": "1440 card /learning/ecde",
+    "pass": true
+  },
+  {
+    "name": "1440 card /learning/primary",
+    "pass": true
+  },
+  {
+    "name": "1440 card /learning/junior-school",
+    "pass": true
+  },
+  {
+    "name": "hero pause",
+    "pass": true
+  },
+  {
+    "name": "hero play",
+    "pass": true
+  },
+  {
+    "name": "1440 map iframe",
+    "pass": true
+  },
+  {
+    "name": "1440 contact actions",
+    "pass": true
+  },
+  {
+    "name": "390 homepage section order",
+    "pass": true
+  },
+  {
+    "name": "390 heading",
+    "pass": true
+  },
+  {
+    "name": "390 overflow",
+    "pass": true
+  },
+  {
+    "name": "390 two features",
+    "pass": true
+  },
+  {
+    "name": "390 no homepage action",
+    "pass": true
+  },
+  {
+    "name": "390 card /learning/ecde",
+    "pass": true
+  },
+  {
+    "name": "390 card /learning/primary",
+    "pass": true
+  },
+  {
+    "name": "390 card /learning/junior-school",
+    "pass": true
+  },
+  {
+    "name": "menu escape",
+    "pass": true
+  },
+  {
+    "name": "390 map iframe",
+    "pass": true
+  },
+  {
+    "name": "390 contact actions",
+    "pass": true
+  },
+  {
+    "name": "320 homepage section order",
+    "pass": true
+  },
+  {
+    "name": "320 heading",
+    "pass": true
+  },
+  {
+    "name": "320 overflow",
+    "pass": true
+  },
+  {
+    "name": "320 two features",
+    "pass": true
+  },
+  {
+    "name": "320 no homepage action",
+    "pass": true
+  },
+  {
+    "name": "320 card /learning/ecde",
+    "pass": true
+  },
+  {
+    "name": "320 card /learning/primary",
+    "pass": true
+  },
+  {
+    "name": "320 card /learning/junior-school",
+    "pass": true
+  },
+  {
+    "name": "320 map iframe",
+    "pass": true
+  },
+  {
+    "name": "320 contact actions",
+    "pass": true
+  },
+  {
+    "name": "768 homepage section order",
+    "pass": true
+  },
+  {
+    "name": "768 heading",
+    "pass": true
+  },
+  {
+    "name": "768 overflow",
+    "pass": true
+  },
+  {
+    "name": "768 two features",
+    "pass": true
+  },
+  {
+    "name": "768 no homepage action",
+    "pass": true
+  },
+  {
+    "name": "768 card /learning/ecde",
+    "pass": true
+  },
+  {
+    "name": "768 card /learning/primary",
+    "pass": true
+  },
+  {
+    "name": "768 card /learning/junior-school",
+    "pass": true
+  },
+  {
+    "name": "768 map iframe",
+    "pass": true
+  },
+  {
+    "name": "768 contact actions",
+    "pass": true
+  },
+  {
+    "name": "1100 homepage section order",
+    "pass": true
+  },
+  {
+    "name": "1100 heading",
+    "pass": true
+  },
+  {
+    "name": "1100 overflow",
+    "pass": true
+  },
+  {
+    "name": "1100 two features",
+    "pass": true
+  },
+  {
+    "name": "1100 no homepage action",
+    "pass": true
+  },
+  {
+    "name": "1100 card /learning/ecde",
+    "pass": true
+  },
+  {
+    "name": "1100 card /learning/primary",
+    "pass": true
+  },
+  {
+    "name": "1100 card /learning/junior-school",
+    "pass": true
+  },
+  {
+    "name": "1100 map iframe",
+    "pass": true
+  },
+  {
+    "name": "1100 contact actions",
+    "pass": true
+  },
+  {
+    "name": "route /our-school",
+    "pass": true
+  },
+  {
+    "name": "overflow /our-school",
+    "pass": true
+  },
+  {
+    "name": "route /learning/ecde",
+    "pass": true
+  },
+  {
+    "name": "overflow /learning/ecde",
+    "pass": true
+  },
+  {
+    "name": "ECDE themes without numbering",
+    "pass": true
+  },
+  {
+    "name": "ECDE consolidated",
+    "pass": true
+  },
+  {
+    "name": "route /learning/primary",
+    "pass": true
+  },
+  {
+    "name": "overflow /learning/primary",
+    "pass": true
+  },
+  {
+    "name": "route /learning/junior-school",
+    "pass": true
+  },
+  {
+    "name": "overflow /learning/junior-school",
+    "pass": true
+  },
+  {
+    "name": "route /school-life",
+    "pass": true
+  },
+  {
+    "name": "overflow /school-life",
+    "pass": true
+  },
+  {
+    "name": "route /stories",
+    "pass": true
+  },
+  {
+    "name": "overflow /stories",
+    "pass": true
+  },
+  {
+    "name": "route /contact",
+    "pass": true
+  },
+  {
+    "name": "overflow /contact",
+    "pass": true
+  },
+  {
+    "name": "navigation /",
+    "pass": true
+  },
+  {
+    "name": "navigation /our-school",
+    "pass": true
+  },
+  {
+    "name": "navigation /school-life",
+    "pass": true
+  },
+  {
+    "name": "navigation /stories",
+    "pass": true
+  },
+  {
+    "name": "navigation /contact",
+    "pass": true
+  },
+  {
+    "name": "navigation /learning/ecde",
+    "pass": true
+  },
+  {
+    "name": "navigation /learning/primary",
+    "pass": true
+  },
+  {
+    "name": "navigation /learning/junior-school",
+    "pass": true
+  },
+  {
+    "name": "navigation /stories/plastic-bottles-school-garden",
+    "pass": true
+  },
+  {
+    "name": "navigation /stories/classroom-expansion",
+    "pass": true
+  },
+  {
+    "name": "navigation /stories/reading-together",
+    "pass": true
+  },
+  {
+    "name": "navigation /stories/art-for-cleaner-air",
+    "pass": true
+  },
+  {
+    "name": "reduced motion",
+    "pass": true
+  },
+  {
+    "name": "map failure fallback",
+    "pass": true
+  },
+  {
+    "name": "map failure directions",
+    "pass": true
+  }
+]

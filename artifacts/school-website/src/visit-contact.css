@@ -2,13 +2,13 @@
 .visit-contact {
   background: var(--ivory);
   color: var(--navy);
-  padding-block: clamp(56px, 7vw, 104px);
+  padding-block: var(--space-section);
   border-top: 1px solid #142c4e18;
 }
 .visit-contact-grid {
   display: grid;
   grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);
-  gap: clamp(36px, 5.6vw, 80px);
+  gap: var(--space-composition);
   align-items: start;
 }
 .visit-contact-copy { min-width: 0; }
@@ -16,19 +16,19 @@
 .visit-contact-title {
   font-size: clamp(52px, 5.1vw, 76px);
   line-height: 1.04;
-  margin: 20px 0 24px;
+  margin: 12px 0 16px;
 }
 .visit-contact-title em { color: var(--school-blue); }
-.visit-contact-intro { max-width: 420px; font-size: 16px; line-height: 1.85; color: #4c5d72; margin: 0 0 28px; }
+.visit-contact-intro { max-width: 440px; font-size: 16px; line-height: 1.85; color: #4c5d72; margin: 0 0 20px; }
 .visit-contact-details { margin: 0; border-top: 1px solid #142c4e25; }
-.visit-contact-details > div { position: relative; padding: 16px 0 16px 36px; border-bottom: 1px solid #142c4e25; }
-.visit-contact-details > div > svg { position: absolute; left: 0; top: 20px; color: var(--school-blue); }
+.visit-contact-details > div { position: relative; padding: 12px 0 12px 36px; border-bottom: 1px solid #142c4e25; }
+.visit-contact-details > div > svg { position: absolute; left: 0; top: 16px; color: var(--school-blue); }
 .visit-contact-details dt { font-size: 11px; font-weight: 700; letter-spacing: .06em; color: #4c5d72; }
 .visit-contact-details dd { margin: 0; }
 .visit-contact-details a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 36px; font-size: clamp(13px, 1.2vw, 16px); font-weight: 600; overflow-wrap: anywhere; line-height: 1.6; }
 .visit-contact-details a svg { flex-shrink: 0; color: var(--school-blue); }
 .visit-contact-details .visit-phone { font-size: 23px; font-weight: 500; letter-spacing: -.02em; }
-.visit-contact-note { margin: 16px 0 28px; font-size: 13px; color: #4c5d72; }
+.visit-contact-note { margin: 12px 0 20px; font-size: 13px; color: #4c5d72; }
 .visit-contact-links { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 28px; }
 .visit-contact-links h3 { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; margin: 0 0 9px; color: var(--school-blue); }
 .visit-contact-links a { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 40px; font-size: 12px; }
@@ -36,10 +36,10 @@
 .visit-contact a { transition: color .18s ease, background-color .18s ease; }
 .visit-contact a:hover { color: var(--school-blue); }
 .visit-map-panel { min-width: 0; background: var(--navy); color: #fff; border-top: 3px solid #be964b; box-shadow: 0 18px 44px #142c4e0d; scroll-margin-top: 110px; }
-.visit-map-top { min-height: 66px; padding: 18px 28px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.visit-map-top { min-height: 56px; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .visit-map-top .eyebrow { color: #edcc7d; font-size: 10px; }
 .visit-map-top > span:last-child { font-size: 11px; color: #d6e1ef; }
-.visit-map-view { position: relative; height: clamp(300px, 25vw, 360px); overflow: hidden; background: #e8ede8; color: var(--navy); }
+.visit-map-view { position: relative; height: clamp(280px, 22.23vw, 320px); overflow: hidden; background: #e8ede8; color: var(--navy); }
 .visit-map-image { display: block; position: absolute; inset: 0; overflow: hidden; }
 .visit-map-tiles { position: absolute; width: 768px; height: 768px; display: grid; grid-template-columns: repeat(3, 256px); pointer-events: none; }
 .visit-map-tiles img { display: block; width: 256px; height: 256px; max-width: none; }
@@ -48,12 +48,12 @@
 .visit-map-marker small { display: block; font-size: 10px; color: #d6e1ef; font-weight: 400; margin-top: 2px; }
 .visit-map-image:hover .visit-map-marker { background: var(--school-blue); }
 .visit-map-credit { position: absolute; right: 0; bottom: 0; background: #fffffff2; padding: 4px 8px; font-size: 10px; line-height: 1.6; }
-.visit-map-info { padding: 28px 32px 32px; }
+.visit-map-info { padding: 24px; }
 .visit-map-info > .eyebrow { color: #edcc7d; font-size: 10px; }
-.visit-map-heading { font-size: clamp(30px, 3vw, 43px); line-height: 1.14; letter-spacing: -.025em; margin: 12px 0 18px; }
+.visit-map-heading { font-size: clamp(30px, 3vw, 43px); line-height: 1.14; letter-spacing: -.025em; margin: 8px 0 12px; }
 .visit-map-heading span { display: block; color: #d6e1ef; font-style: italic; }
 .visit-arrival-note { max-width: 360px; color: #d6e1ef; font-size: 12px; line-height: 1.8; margin: 0; }
-.visit-map-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 22px; margin-top: 26px; }
+.visit-map-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 20px; margin-top: 20px; }
 .visit-map-actions a { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 46px; font-size: 12px; font-weight: 600; }
 .visit-map-actions .visit-directions { padding: 12px 18px; background: #f1d18b; color: var(--navy); }
 .visit-map-actions .visit-directions:hover { background: #fff4d9; color: var(--navy); }
@@ -72,10 +72,10 @@
   .visit-map-top { padding-inline: 24px; }
 }
 @media (max-width: 780px) {
-  .visit-contact-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .visit-contact-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .visit-contact-intro { max-width: 520px; }
   .visit-contact-details a { font-size: 15px; }
-  .visit-map-view { height: 340px; }
+  .visit-map-view { height: 300px; }
   .visit-map-heading { font-size: 38px; }
 }
 @media (max-width: 420px) {
@@ -87,11 +87,11 @@
   .visit-contact-links { gap: 18px; }
   .visit-contact-links h3 { font-size: 9px; letter-spacing: .04em; }
   .visit-contact-links a { font-size: 11px; gap: 4px; min-height: 44px; }
-  .visit-map-top { padding: 18px; gap: 8px; }
+  .visit-map-top { padding: 14px 18px; gap: 8px; }
   .visit-map-top .eyebrow { font-size: 9px; }
   .visit-map-top > span:last-child { font-size: 10px; }
   .visit-map-view { height: 280px; }
-  .visit-map-info { padding: 26px 22px; }
+  .visit-map-info { padding: 22px; }
   .visit-map-heading { font-size: 33px; }
   .visit-map-actions { align-items: stretch; flex-direction: column; gap: 8px; }
 }

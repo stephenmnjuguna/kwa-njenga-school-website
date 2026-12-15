@@ -69,3 +69,12 @@ docs/CONTENT_APPROVAL_REGISTER.md
 # Python cache files
 __pycache__/
 *.py[cod]
+
+# Playwright capture output and QA screenshots (keep .md/.txt/.json results)
+playwright-report/
+test-results/
+docs/*-qa/*.png
+docs/*-qa/*.jpg
+docs/*-qa/*.jpeg
+docs/*-qa/*.webp
+docs/*-qa/*.mp4

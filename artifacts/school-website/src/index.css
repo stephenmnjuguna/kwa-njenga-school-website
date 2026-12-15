@@ -23,6 +23,9 @@
   --font-mono: "DM Mono", monospace;
 }
 :root {
+  --space-section: clamp(40px, 4.45vw, 64px);
+  --space-composition: clamp(24px, 3.34vw, 48px);
+  --space-heading: clamp(24px, 2.23vw, 32px);
   font-family: "Manrope", Arial, sans-serif;
   color: #193c3c;
   background: #f7f2e9;
@@ -89,7 +92,7 @@ section[id] {
   font-weight: 500;
 }
 .section {
-  padding-block: clamp(82px, 10vw, 150px);
+  padding-block: var(--space-section);
 }
 .section-title {
   font-size: clamp(56px, 6.4vw, 100px);
@@ -1110,9 +1113,6 @@ section[id] {
   }
   .step-main small {
     padding-top: 12px;
-  }
-  .section {
-    padding-block: 84px;
   }
   .section-title {
     font-size: clamp(55px, 14vw, 74px);

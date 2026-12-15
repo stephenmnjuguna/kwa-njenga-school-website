@@ -18,10 +18,6 @@ article,
 .container-wide {
   min-width: 0;
 }
-.section,
-.welcome-section {
-  padding-block: clamp(56px, 6vw, 88px);
-}
 .display {
   text-wrap: balance;
 }
@@ -81,11 +77,12 @@ button:focus-visible {
   margin-top: 16px;
 }
 .welcome-grid {
-  gap: clamp(32px, 5vw, 76px);
-  align-items: center;
+  gap: var(--space-composition);
+  align-items: start;
 }
 .welcome-photo {
   position: relative;
+  align-self: start;
 }
 .welcome-photo img {
   aspect-ratio: 1.23;
@@ -114,7 +111,7 @@ button:focus-visible {
 .stage-primary .stage-content,
 .stage-junior .stage-content {
   min-height: 0;
-  padding: 22px 24px 28px;
+  padding: 20px 24px 24px;
 }
 .stage-content h3 {
   font-size: clamp(28px, 2.7vw, 38px);
@@ -146,9 +143,9 @@ button:focus-visible {
 .practice-heading {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
-  gap: 60px;
+  gap: var(--space-composition);
   align-items: end;
-  margin-bottom: 40px;
+  margin-bottom: var(--space-heading);
 }
 .practice-heading .eyebrow {
   color: var(--gold);
@@ -169,8 +166,8 @@ button:focus-visible {
 .practice-layout {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
-  gap: 60px;
-  align-items: center;
+  gap: var(--space-composition);
+  align-items: start;
 }
 .practice-layout .school-image img {
   aspect-ratio: 1.17;
@@ -179,7 +176,7 @@ button:focus-visible {
   display: grid;
   grid-template-columns: 28px 1fr;
   gap: 18px;
-  padding: 20px 0;
+  padding: 16px 0;
   border-top: 1px solid #ffffff35;
 }
 .practice-notes article > span {
@@ -206,8 +203,8 @@ button:focus-visible {
 }
 .life-heading {
   grid-template-columns: 1.35fr 1fr;
-  gap: 18px 60px;
-  margin-bottom: 40px;
+  gap: 12px var(--space-composition);
+  margin-bottom: var(--space-heading);
 }
 .life-heading h2 {
   margin: 0;
@@ -230,7 +227,7 @@ button:focus-visible {
 .life-story-copy h3 {
   font-size: clamp(32px, 3.4vw, 48px);
   line-height: 1.08;
-  margin: 18px 0;
+  margin: 12px 0;
 }
 .life-story-copy p:not(.eyebrow) {
   font-size: 16px;
@@ -244,7 +241,7 @@ button:focus-visible {
 .life-stories {
   display: grid;
   grid-template-columns: 1.13fr 1fr;
-  gap: 64px;
+  gap: var(--space-composition);
   align-items: start;
 }
 .life-voices .school-image img {
@@ -252,14 +249,14 @@ button:focus-visible {
   object-position: center 38%;
 }
 .life-chess {
-  padding-top: 74px;
+  padding-top: 24px;
 }
 .life-chess .school-image img {
-  aspect-ratio: 1.25;
+  aspect-ratio: 1.5;
   object-position: 45% center;
 }
 .life-story-copy {
-  padding-top: 20px;
+  padding-top: 16px;
 }
 .life-play .life-story-copy {
   padding-top: 0;
@@ -270,8 +267,8 @@ button:focus-visible {
   justify-content: space-between;
   align-items: center;
   border-top: 1px solid #142c4e35;
-  padding-top: 28px;
-  margin-top: 44px;
+  padding-top: 20px;
+  margin-top: 32px;
   font-size: 13px;
 }
 .life-end .underlined-link {
@@ -314,7 +311,7 @@ button:focus-visible {
   font-size: 15px;
   line-height: 1.75;
   color: #435570;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
 }
 .news-copy .eyebrow {
   font-family: Manrope, Arial, sans-serif;
@@ -338,13 +335,10 @@ button:focus-visible {
   align-self: start;
 }
 .news-featured .news-copy {
-  padding: 36px;
+  padding: 28px;
 }
 .news-featured .school-image img {
   aspect-ratio: 1.75;
-}
-.page-hero {
-  padding-bottom: 56px;
 }
 .page-hero h1 {
   font-size: clamp(42px, 5.1vw, 72px);
@@ -357,7 +351,7 @@ button:focus-visible {
 .community-initiative {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 70px;
+  gap: var(--space-composition);
 }
 .heritage-narrative h2,
 .community-initiative h2 {
@@ -382,7 +376,7 @@ button:focus-visible {
 .history-section > .container-wide {
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
-  gap: 80px;
+  gap: var(--space-composition);
 }
 .history-heading h2 {
   margin-block: 24px;
@@ -401,7 +395,7 @@ button:focus-visible {
 .history-list article {
   grid-template-columns: 108px 1fr;
   gap: 24px;
-  padding: 28px 0;
+  padding: 20px 0;
   border-color: #ffffff35;
 }
 .history-date {
@@ -614,7 +608,7 @@ button:focus-visible {
   .stage-early .stage-content,
   .stage-primary .stage-content,
   .stage-junior .stage-content {
-    padding: 22px 24px 26px;
+    padding: 20px 24px 24px;
   }
   .life-heading,
   .life-stories {
@@ -622,7 +616,7 @@ button:focus-visible {
     gap: 24px;
   }
   .life-heading {
-    margin-bottom: 30px;
+    margin-bottom: var(--space-heading);
   }
   .life-play {
     margin-bottom: 40px;
@@ -654,7 +648,7 @@ button:focus-visible {
     gap: 28px;
   }
   .practice-notes article {
-    padding-block: 19px;
+    padding-block: 16px;
   }
   .news-featured {
     display: flex;
@@ -703,7 +697,7 @@ button:focus-visible {
 .hero .hero-intro { margin-inline: auto; }
 .hero h1 { font-size: clamp(44px, 6.5vw, 94px); line-height: 1.06; letter-spacing: -.035em; }
 .hero-tagline { font-size: clamp(24px, 3vw, 42px); line-height: 1.2; color: #edcc7d; margin: 0 0 24px; }
-.explore-heading { margin: 0 0 36px; }
+.explore-heading { margin: 0 0 var(--space-heading); }
 .visit-location { margin-top: 56px; }
 .contact-embedded { padding: 40px 0 0; border-top: 1px solid #ffffff35; background: transparent; color: inherit; }
 .contact-embedded .contact-grid { grid-template-columns: .8fr 1.2fr; }

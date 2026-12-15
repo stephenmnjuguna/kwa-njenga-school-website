@@ -14,10 +14,6 @@ body {
 .container-wide {
   width: min(1280px, calc(100% - 104px));
 }
-.section,
-.welcome-section {
-  padding-block: 88px;
-}
 .section-title,
 .welcome-copy h2,
 .action-intro h2 {
@@ -201,7 +197,7 @@ p {
   min-height: 44px;
 }
 .welcome-grid {
-  gap: 72px;
+  gap: var(--space-composition);
   grid-template-columns: 1fr 1fr;
 }
 .welcome-copy > p:not(.eyebrow),
@@ -216,7 +212,7 @@ p {
 }
 .welcome-copy .welcome-lead {
   font-size: 22px !important;
-  margin-block: 24px 16px;
+  margin-block: 20px 12px;
 }
 .welcome-photo {
   align-self: center;
@@ -419,13 +415,13 @@ p {
 }
 .page-hero {
   background: var(--school-sky);
-  padding: 24px 0 64px;
+  padding: 24px 0 40px;
 }
 .breadcrumb {
   display: flex;
   gap: 12px;
   font-size: 12px;
-  margin-bottom: 40px;
+  margin-bottom: 24px;
 }
 .breadcrumb a {
   text-decoration: underline;
@@ -433,13 +429,13 @@ p {
 .page-hero-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 64px;
+  gap: var(--space-composition);
   align-items: center;
 }
 .page-hero h1 {
   font-size: clamp(44px, 5vw, 72px);
   line-height: 1.03;
-  margin: 20px 0 24px;
+  margin: 16px 0 20px;
   max-width: 650px;
 }
 .page-intro {
@@ -447,7 +443,7 @@ p {
   font-size: 19px;
 }
 .page-hero .school-image img {
-  aspect-ratio: 6/5;
+  aspect-ratio: 3/2;
   object-position: center 35%;
 }
 .text-only {
@@ -456,7 +452,7 @@ p {
 .editorial-intro {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 24px 64px;
+  gap: 16px var(--space-composition);
   align-items: start;
 }
 .editorial-intro .eyebrow {
@@ -475,8 +471,8 @@ p {
 .topic-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 40px;
-  margin-top: 56px;
+  gap: var(--space-heading);
+  margin-top: var(--space-heading);
 }
 .topic-grid article {
   border-top: 1px solid #9caeaa;
@@ -489,7 +485,7 @@ p {
 .topic-grid h3 {
   font-size: 32px;
   line-height: 1.15;
-  margin: 20px 0 16px;
+  margin: 12px 0;
 }
 .topic-grid p {
   font-size: 16px;
@@ -497,7 +493,7 @@ p {
 }
 .related-strip {
   background: var(--school-sky);
-  padding-block: 32px;
+  padding-block: 24px;
 }
 .related-strip .container-wide {
   display: flex;
@@ -516,7 +512,7 @@ p {
 .next-step {
   background: var(--teal);
   color: var(--ivory);
-  padding-block: 64px;
+  padding-block: var(--space-section);
 }
 .next-step .container-wide {
   display: flex;
@@ -538,7 +534,7 @@ p {
 .place-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 72px;
+  gap: var(--space-composition);
   align-items: center;
 }
 .place-grid h2 {
@@ -684,10 +680,6 @@ button:focus-visible {
 @media (max-width: 700px) {
   .container-wide {
     width: calc(100% - 40px);
-  }
-  .section,
-  .welcome-section {
-    padding-block: 56px;
   }
   .header-inner {
     min-height: 76px;
@@ -868,10 +860,10 @@ button:focus-visible {
     font-size: 11px;
   }
   .page-hero {
-    padding-block: 20px 40px;
+    padding-block: 20px 32px;
   }
   .breadcrumb {
-    margin-bottom: 28px;
+    margin-bottom: 20px;
   }
   .page-hero h1 {
     font-size: 44px;
@@ -888,7 +880,7 @@ button:focus-visible {
     font-size: 36px;
   }
   .topic-grid {
-    margin-top: 40px;
+    margin-top: var(--space-heading);
   }
   .topic-grid h3 {
     font-size: 30px;
@@ -898,9 +890,6 @@ button:focus-visible {
     gap: 16px;
     align-items: flex-start;
     flex-direction: column;
-  }
-  .next-step {
-    padding-block: 48px;
   }
   .next-step .container-wide {
     flex-direction: column;

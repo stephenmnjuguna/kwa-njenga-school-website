@@ -5,7 +5,6 @@
 }
 .welcome-section {
   background: #f7f2e9;
-  padding-block: clamp(92px, 10vw, 156px);
 }
 .welcome-grid {
   display: grid;
@@ -20,7 +19,7 @@
   font-size: clamp(61px, 6.3vw, 96px);
 }
 .welcome-copy > p:not(.eyebrow) {
-  max-width: 495px;
+  max-width: 560px;
   color: #415c59;
   font-size: 14px;
   line-height: 1.9;
@@ -220,7 +219,7 @@
   font-weight: 800;
 }
 .stage-copy {
-  margin: 0 0 24px;
+  margin: 0 0 16px;
   color: #35514d;
   font-size: 12px;
   line-height: 1.7;
@@ -624,9 +623,6 @@
 }
 @media (max-width: 600px) {
   .contact-grid { grid-template-columns: minmax(0, 1fr); }
-  .welcome-section {
-    padding-block: 86px;
-  }
   .welcome-copy h2,
   .action-intro h2 {
     font-size: clamp(57px, 14vw, 76px);
