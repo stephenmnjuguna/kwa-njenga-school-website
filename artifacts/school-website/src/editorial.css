@@ -245,7 +245,7 @@ button:focus-visible {
   align-items: start;
 }
 .life-voices .school-image img {
-  aspect-ratio: 1.6;
+  aspect-ratio: 1.5;
   object-position: center 38%;
   transition: transform .35s ease;
 }
@@ -319,7 +319,7 @@ button:focus-visible {
 }
 .news-card .school-image figcaption {
   color: #556075;
-  padding: 12px 24px 0;
+  padding: 8px 24px 0;
 }
 .news-copy {
   display: flex;
@@ -358,7 +358,7 @@ button:focus-visible {
   padding: 28px;
 }
 .news-featured .school-image img {
-  aspect-ratio: 1.75;
+  aspect-ratio: 1.6;
 }
 .page-hero h1 {
   font-size: clamp(42px, 5.1vw, 72px);

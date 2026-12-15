@@ -46,7 +46,7 @@
 .news-featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; }
 .news-featured .school-image { align-self: stretch; }
 .news-featured .school-image img { aspect-ratio: 16/10; object-position: center 38%; }
-.news-card .school-image img { object-position: center 30%; }
+.news-card .school-image img { object-position: center 35%; }
 .news-card .school-image figcaption { font-size: 11px; padding: 10px 22px 0; }
 .news-copy { padding: 24px; }
 .news-copy .eyebrow { font-size: 10px; line-height: 1.7; letter-spacing: .05em; color: var(--school-blue); }
