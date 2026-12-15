@@ -148,8 +148,7 @@ export function InteriorPage({ path }: { path: string }) {
           <div>
             <p className="eyebrow">Our beginnings / 1991</p>
             <h2 className="display">
-              A place to learn.
-              <br />A community to belong to.
+              A place to learn. A community to belong to.
             </h2>
           </div>
           <div>
@@ -177,9 +176,7 @@ export function InteriorPage({ path }: { path: string }) {
             <div className="history-heading">
               <p className="eyebrow">Our story through time</p>
               <h2 className="display">
-                Built together.
-                <br />
-                Still growing.
+                Built together. Still growing.
               </h2>
               <p>
                 Classrooms, creative work and everyday acts of care mark the
@@ -212,9 +209,7 @@ export function InteriorPage({ path }: { path: string }) {
           <div>
             <p className="eyebrow">Mukuru kwa Njenga / Our neighbourhood</p>
             <h2 className="display">
-              School and community,
-              <br />
-              side by side.
+              School and community, side by side.
             </h2>
             <p>
               The school's relationship with its neighbourhood is visible in
@@ -321,9 +316,7 @@ export function InteriorPage({ path }: { path: string }) {
           <div>
             <p className="eyebrow">Chess / Introduced in 2026</p>
             <h2 className="display">
-              Thinking Ahead,
-              <br />
-              One Move at a Time
+              Thinking Ahead, One Move at a Time
             </h2>
             <p>
               The 2026 chess initiative brings strategy and concentration into
@@ -383,9 +376,7 @@ export function InteriorPage({ path }: { path: string }) {
           <div>
             <p className="eyebrow">Community initiatives / ECDE</p>
             <h2 className="display">
-              A classroom renewed,
-              <br />
-              together.
+              A classroom renewed, together.
             </h2>
             <p className="lead-paragraph">
               Teachers, parents and partners came together to improve the spaces

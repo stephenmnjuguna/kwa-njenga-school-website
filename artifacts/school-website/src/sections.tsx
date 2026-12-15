@@ -42,9 +42,7 @@ export function Welcome() {
         <div className="welcome-copy">
           <p className="eyebrow section-label">Our school</p>
           <h2 id="welcome-title" className="display section-title">
-            A School Shaped
-            <br />
-            by Its Community.
+            A School Shaped by Its Community.
           </h2>
           <p className="welcome-lead">
             A story that began with classrooms, and grew through people.
@@ -245,9 +243,7 @@ export function SchoolLife() {
             <div className="life-story-copy">
               <p className="eyebrow">Chess & strategic thinking</p>
               <h3 className="display">
-                Thinking Ahead,
-                <br />
-                One Move at a Time
+                Thinking Ahead, One Move at a Time
               </h3>
               <p>
                 A board, a question and a choice. Chess offers learners a space

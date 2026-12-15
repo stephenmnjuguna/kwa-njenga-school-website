@@ -6,6 +6,7 @@
   --type-small: 13px;
 }
 body { font-size: var(--type-body); line-height: 1.75; }
+h1, h2, h3 { text-wrap: balance; }
 .display { line-height: 1.12; letter-spacing: -.03em; }
 .section-title, .welcome-copy h2, .learning-heading h2, .community-heading h2,
 .heritage-narrative h2, .community-initiative h2, .editorial-intro h2,
