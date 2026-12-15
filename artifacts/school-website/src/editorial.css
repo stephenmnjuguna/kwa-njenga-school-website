@@ -34,7 +34,7 @@ article,
 }
 a:focus-visible,
 button:focus-visible {
-  outline-color: #bc8c20;
+  outline-color: #145fa6;
 }
 .hero-copy {
   max-width: 1050px;
@@ -570,7 +570,7 @@ button:focus-visible {
     padding-block: 70px 105px;
   }
   .hero-eyebrow {
-    font-size: 9px;
+    font-size: 12px;
     letter-spacing: 0.1em;
   }
   .hero-intro {

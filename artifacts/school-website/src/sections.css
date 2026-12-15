@@ -690,7 +690,7 @@
     height: clamp(250px, 73vw, 380px);
   }
   .stage-media-caption {
-    font-size: 11px;
+    font-size: 12px;
   }
   .stage-content {
     min-height: 0;

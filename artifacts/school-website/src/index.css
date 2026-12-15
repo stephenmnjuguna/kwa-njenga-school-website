@@ -57,8 +57,8 @@ a {
 }
 a:focus-visible,
 button:focus-visible {
-  outline: 3px solid #c45f43;
-  outline-offset: 4px;
+  outline: 3px solid #145fa6;
+  outline-offset: 2px;
 }
 ::selection {
   background: #f1c75d;
@@ -1058,7 +1058,7 @@ section[id] {
     font-size: 15px;
   }
   .brand-copy small {
-    font-size: 8px;
+    font-size: 12px;
   }
   .brand {
     min-width: 0;
@@ -1068,7 +1068,7 @@ section[id] {
     padding-bottom: 27px;
   }
   .hero-eyebrow {
-    font-size: 10px;
+    font-size: 12px;
   }
   .hero h1 {
     font-size: clamp(66px, 17vw, 92px);
@@ -1087,7 +1087,7 @@ section[id] {
     height: 390px;
   }
   .visual-caption {
-    font-size: 8px;
+    font-size: 12px;
   }
   .visual-caption span:last-child {
     max-width: 160px;
@@ -1096,7 +1096,7 @@ section[id] {
   .hero-footer {
     flex-direction: column;
     gap: 5px;
-    font-size: 9px;
+    font-size: 12px;
   }
   .first-steps-grid {
     grid-template-columns: 1fr;
@@ -1147,7 +1147,7 @@ section[id] {
   .life-art-label {
     padding: 14px;
     max-width: 220px;
-    font-size: 9px;
+    font-size: 12px;
   }
   .visit-list > div {
     grid-template-columns: 35px 1fr;
@@ -1196,10 +1196,10 @@ section[id] {
 }
 @media (max-width: 600px) {
   .visual-caption {
-    font-size: 9px;
+    font-size: 12px;
   }
   .brand-copy small {
-    font-size: 9px;
+    font-size: 12px;
   }
 }
 
@@ -1357,7 +1357,7 @@ section[id] {
   letter-spacing: .02em;
   backdrop-filter: blur(8px);
 }
-.hero-motion-toggle:focus-visible { outline: 3px solid #f1ca62; outline-offset: 3px; }
+.hero-motion-toggle:focus-visible { outline: 3px solid #145fa6; outline-offset: 2px; }
 .hero-motion-toggle:hover {
   background: #f1ca62;
   border-color: #f1ca62;
@@ -1419,11 +1419,11 @@ section[id] {
   .hero-intro { font-size: 14px; line-height: 1.65; }
   .hero-actions { gap: 17px; margin-top: 24px; }
   .hero-bottom { align-items: flex-start; gap: 12px; }
-  .hero-photo-caption { font-size: 9px; }
-  .hero-motion-toggle { font-size: 0; width: 36px; justify-content: center; }
+  .hero-photo-caption { font-size: 12px; }
+  .hero-motion-toggle { font-size: 12px; width: 44px; min-width: 44px; min-height: 44px; justify-content: center; }
   .hero-motion-toggle svg { flex: 0 0 auto; }
   .life-photo-wrap img { aspect-ratio: .95; }
-  .life-photo-wrap figcaption { max-width: 235px; font-size: 9px; padding: 13px 15px; }
+  .life-photo-wrap figcaption { max-width: 235px; font-size: 12px; padding: 13px 15px; }
 }
 @media (max-width: 360px) {
   .hero-stage { min-height: 770px; }

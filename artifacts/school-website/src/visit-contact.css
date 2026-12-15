@@ -59,8 +59,8 @@
 .visit-map-actions .visit-directions:hover { background: #fff4d9; color: var(--navy); }
 .visit-google-link { color: white; text-decoration: underline; text-underline-offset: 5px; text-decoration-color: #ffffff60; }
 .visit-map-actions .visit-google-link:hover { color: #edcc7d; }
-.visit-contact a:focus-visible { outline: 3px solid #b7831c; outline-offset: 4px; }
-.visit-map-panel a:focus-visible { outline-color: #edcc7d; outline-offset: -4px; }
+.visit-contact a:focus-visible { outline: 3px solid #145fa6; outline-offset: 2px; }
+.visit-map-panel a:focus-visible { outline-color: #145fa6; outline-offset: 2px; }
 .visit-map-unavailable { min-height: 100%; padding: 40px 32px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: #e6edf2; }
 .visit-map-unavailable > svg { color: var(--school-blue); }
 .visit-map-unavailable p { font-size: 34px; line-height: 1.15; margin: 18px 0 12px; max-width: 290px; }
@@ -85,11 +85,11 @@
   .visit-contact-details a { font-size: 13px; gap: 6px; }
   .visit-contact-details .visit-phone { font-size: 22px; }
   .visit-contact-links { gap: 18px; }
-  .visit-contact-links h3 { font-size: 9px; letter-spacing: .04em; }
-  .visit-contact-links a { font-size: 11px; gap: 4px; min-height: 44px; }
+  .visit-contact-links h3 { font-size: 12px; letter-spacing: .04em; }
+  .visit-contact-links a { font-size: 12px; gap: 4px; min-height: 44px; }
   .visit-map-top { padding: 14px 18px; gap: 8px; }
-  .visit-map-top .eyebrow { font-size: 9px; }
-  .visit-map-top > span:last-child { font-size: 10px; }
+  .visit-map-top .eyebrow { font-size: 12px; }
+  .visit-map-top > span:last-child { font-size: 12px; }
   .visit-map-view { height: 280px; }
   .visit-map-info { padding: 22px; }
   .visit-map-heading { font-size: 33px; }
