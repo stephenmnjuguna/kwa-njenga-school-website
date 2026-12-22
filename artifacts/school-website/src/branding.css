@@ -50,7 +50,7 @@
 .news-card .school-image img { object-position: center 35%; }
 .news-card .school-image figcaption { font-size: 11px; padding: 10px 22px 0; }
 .news-copy { padding: 24px; }
-.news-copy .eyebrow { font-size: 10px; line-height: 1.7; letter-spacing: .05em; color: var(--school-blue); }
+.news-copy .eyebrow { font-size: 10px; line-height: 1.7; letter-spacing: .1em; color: var(--school-blue); }
 .news-copy h3 { font-size: clamp(26px, 2.5vw, 34px); line-height: 1.15; margin: 14px 0; }
 .news-featured h3 { font-size: clamp(34px, 3.5vw, 48px); }
 .news-copy .underlined-link { margin-top: 16px; }

@@ -26,7 +26,7 @@ h1, h2, h3 { text-wrap: balance; }
 .welcome-copy .welcome-lead { font-size: clamp(20px, 1.6vw, 23px); }
 .article-body > p:not(.eyebrow) { font-size: clamp(17px, 1.3vw, 19px); line-height: 1.85; }
 .eyebrow, .section-label, .news-copy .eyebrow, .stage-alias {
-  font-size: 12px; line-height: 1.6; letter-spacing: .07em;
+  font-size: 12px; line-height: 1.6; letter-spacing: .1em;
 }
 .news-copy .story-date { text-transform: none; letter-spacing: 0; font-size: var(--type-small); }
 .school-image figcaption, .editorial-photo figcaption, .news-card .school-image figcaption,
@@ -38,7 +38,7 @@ h1, h2, h3 { text-wrap: balance; }
 .breadcrumb, .activity-navigation, .life-end { font-size: var(--type-small); }
 
 /* Retain the split contact composition, with readable labels and quieter links. */
-.visit-contact .eyebrow { font-size: 12px; letter-spacing: .07em; }
+.visit-contact .eyebrow { font-size: 12px; letter-spacing: .1em; }
 .visit-contact-title { font-size: var(--type-section); line-height: 1.1; }
 .visit-contact-intro { font-size: 16px; line-height: 1.8; }
 .visit-contact-details dt { font-size: 13px; letter-spacing: .02em; }

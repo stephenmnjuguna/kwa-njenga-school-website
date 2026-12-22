@@ -12,7 +12,7 @@
   align-items: start;
 }
 .visit-contact-copy { min-width: 0; }
-.visit-contact .eyebrow { color: var(--school-blue); letter-spacing: .16em; font-size: 11px; }
+.visit-contact .eyebrow { color: var(--school-blue); letter-spacing: .1em; font-size: 11px; }
 .visit-contact-title {
   font-size: clamp(52px, 5.1vw, 76px);
   line-height: 1.04;
