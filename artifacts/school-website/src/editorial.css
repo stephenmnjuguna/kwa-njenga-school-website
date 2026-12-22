@@ -170,7 +170,7 @@ button:focus-visible {
   align-items: start;
 }
 .practice-layout .school-image img {
-  aspect-ratio: 1.17;
+  aspect-ratio: 1.45;
 }
 .practice-notes article {
   display: grid;
@@ -364,7 +364,7 @@ button:focus-visible {
   padding: 28px;
 }
 .news-featured .school-image img {
-  aspect-ratio: 1.6;
+  aspect-ratio: 1.9;
 }
 .page-hero h1 {
   font-size: clamp(42px, 5.1vw, 72px);
@@ -545,7 +545,7 @@ button:focus-visible {
 }
 @media (min-width: 701px) and (max-width: 1099px) {
   .stage-list {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .stage-card:last-child .stage-content {
     min-height: 0;

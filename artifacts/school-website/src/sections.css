@@ -70,7 +70,7 @@
 }
 .welcome-photo img {
   aspect-ratio: 4 / 5;
-  max-height: 690px;
+  max-height: 520px;
   object-position: 42% center;
   filter: saturate(0.86);
 }

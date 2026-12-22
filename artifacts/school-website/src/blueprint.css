@@ -449,7 +449,7 @@ p {
   font-size: 19px;
 }
 .page-hero .school-image img {
-  aspect-ratio: 3/2;
+  aspect-ratio: 16/9;
   object-position: center 35%;
 }
 .text-only {
