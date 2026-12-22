@@ -16,7 +16,7 @@
   --color-secondary-foreground: #fffaf1;
   --color-muted: #e9e0d1;
   --color-muted-foreground: #4b6766;
-  --color-accent: #f1c75d;
+  --color-accent: var(--gold-soft);
   --color-accent-foreground: #193c3c;
   --font-sans: "Manrope", Arial, sans-serif;
   --font-serif: "Instrument Serif", Georgia, serif;
@@ -62,7 +62,7 @@ button:focus-visible {
   outline-offset: 2px;
 }
 ::selection {
-  background: #f1c75d;
+  background: var(--gold);
   color: #193c3c;
 }
 :where(section[id], [id]) {
@@ -145,7 +145,7 @@ button:focus-visible {
   height: 39px;
   display: grid;
   place-items: center;
-  background: #f1c75d;
+  background: var(--gold);
   border-radius: 50%;
 }
 .brand-mark span {
@@ -344,7 +344,7 @@ button:focus-visible {
   width: 29%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: #f5cf6a;
+  background: var(--gold);
   top: 8%;
   right: 11%;
   box-shadow: 0 0 0 24px #f4d58d40;
@@ -512,7 +512,7 @@ button:focus-visible {
   font:
     11px/1.4 "DM Mono",
     monospace;
-  color: #f1c75d;
+  color: var(--gold-soft);
   padding-top: 4px;
 }
 .step-main {
@@ -539,7 +539,7 @@ button:focus-visible {
   display: inline-flex;
   gap: 8px;
   align-items: center;
-  color: #f1c75d;
+  color: var(--gold-soft);
   font-size: 11px;
   font-weight: 800;
 }
@@ -633,7 +633,7 @@ button:focus-visible {
   padding: clamp(24px, 2.5vw, 39px);
 }
 .pathway-sun {
-  background: #f1ca62;
+  background: var(--gold);
 }
 .pathway-cream {
   background: #f8f3e9;
@@ -739,7 +739,7 @@ button:focus-visible {
   gap: 10%;
 }
 .visit-grid .eyebrow {
-  color: #f1c75d;
+  color: var(--gold-soft);
 }
 .visit-grid h2 {
   max-width: 650px;
@@ -752,7 +752,7 @@ button:focus-visible {
   margin: 32px 0 27px;
 }
 .button-light {
-  background: #f1ca62;
+  background: var(--gold);
   color: #193c3c;
 }
 .button-light:hover {
@@ -772,7 +772,7 @@ button:focus-visible {
   border-bottom: 1px solid #ffffff40;
 }
 .visit-list span {
-  color: #f1c75d;
+  color: var(--gold-soft);
   font:
     11px/1.5 "DM Mono",
     monospace;
@@ -839,7 +839,7 @@ button:focus-visible {
   line-height: 1.1;
 }
 .contact-section {
-  background: #f1ca62;
+  background: var(--gold);
 }
 .contact-grid {
   display: grid;
@@ -891,7 +891,7 @@ button:focus-visible {
   letter-spacing: -0.04em;
 }
 .footer-brand span {
-  color: #f1ca62;
+  color: var(--gold-soft);
 }
 .footer-grid p {
   font:
@@ -909,7 +909,7 @@ button:focus-visible {
 }
 .footer-grid nav a:hover,
 .footer-bottom a:hover {
-  color: #f1ca62;
+  color: var(--gold-soft);
 }
 .footer-bottom {
   display: flex;
@@ -975,13 +975,13 @@ button:focus-visible {
     font:
       10px/1 "DM Mono",
       monospace;
-    color: #f1ca62;
-  }
-  .mobile-nav a svg {
+    color: var(--gold-soft);
+}
+.mobile-nav a svg {
     margin-left: auto;
   }
   .mobile-nav .mobile-nav-contact {
-    background: #f1ca62;
+    background: var(--gold);
     color: #193c3c;
     margin-top: 20px;
     border: 0;
@@ -1308,7 +1308,7 @@ button:focus-visible {
 .hero-eyebrow,
 .hero h1 em,
 .hero-period {
-  color: #f1ca62;
+  color: var(--gold-soft);
 }
 .hero-eyebrow .eyebrow-rule {
   background: currentColor;
@@ -1335,8 +1335,8 @@ button:focus-visible {
   border-color: #fffaf1;
 }
 .hero .text-link:hover {
-  color: #f1ca62;
-  border-color: #f1ca62;
+  color: var(--gold-soft);
+  border-color: var(--gold-soft);
 }
 .hero-bottom {
   display: flex;
@@ -1356,7 +1356,7 @@ button:focus-visible {
   letter-spacing: .055em;
 }
 .hero-caption-index {
-  color: #f1ca62;
+  color: var(--gold-soft);
   white-space: nowrap;
 }
 .hero-motion-toggle {
@@ -1377,8 +1377,8 @@ button:focus-visible {
 }
 .hero-motion-toggle:focus-visible { outline: 3px solid #145fa6; outline-offset: 2px; }
 .hero-motion-toggle:hover {
-  background: #f1ca62;
-  border-color: #f1ca62;
+  background: var(--gold);
+  border-color: var(--gold);
   color: #193c3c;
 }
 .hero-footer {

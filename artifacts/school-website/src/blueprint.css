@@ -56,16 +56,16 @@ p {
 }
 .desktop-nav a:hover,
 .desktop-nav a[aria-current] {
-  border-color: #e8c66a;
+  border-color: var(--gold-soft);
 }
 .header-action {
-  border: 1px solid #e8c66a;
+  border: 1px solid var(--gold-soft);
   border-radius: 3px;
   color: #fff;
   padding: 12px 16px;
 }
 .header-action:hover {
-  background: #e8c66a;
+  background: var(--gold-soft);
   color: var(--teal);
 }
 .learning-disclosure {
@@ -120,7 +120,7 @@ p {
 }
 #mobile-learning {
   padding-left: 18px;
-  border-left: 2px solid #e8c66a;
+  border-left: 2px solid var(--gold-soft);
 }
 #mobile-learning a {
   font-size: 19px;
@@ -292,8 +292,8 @@ p {
   color: #e2e9e6;
 }
 .action-intro .underlined-link {
-  border-color: #e8c66a;
-  color: #e8c66a;
+  border-color: var(--gold-soft);
+  color: var(--gold-soft);
 }
 .school-image {
   margin: 0;

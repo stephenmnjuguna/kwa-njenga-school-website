@@ -264,13 +264,13 @@
   padding-top: clamp(28px, 5vw, 76px);
 }
 .action-intro .section-label {
-  color: #f1ca62;
+  color: var(--gold-soft);
 }
 .action-intro h2 {
   font-size: clamp(57px, 6vw, 90px);
 }
 .action-intro h2 em {
-  color: #f1ca62;
+  color: var(--gold-soft);
 }
 .action-intro > p:last-child {
   max-width: 480px;
