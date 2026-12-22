@@ -83,3 +83,37 @@ h1, h2, h3 { text-wrap: balance; }
 @media (max-width: 359px) {
   .visit-contact-links { grid-template-columns: minmax(0, 1fr); }
 }
+
+@media print {
+  .site-header,
+  .desktop-nav,
+  .mobile-nav,
+  .menu-toggle,
+  .header-action,
+  .skip-link,
+  .hero-motion-toggle,
+  .hero-shot,
+  .hero-light,
+  .next-step,
+  .footer-grid nav,
+  .button {
+    display: none;
+  }
+
+  html, body { background: #fff; color: #000; }
+  h1, h2, h3, h4, h5, h6 { color: #000; }
+
+  .news-card, .life-voices, .life-chess, .next-step, .stage-card,
+  .visit-map-panel, .visit-map-marker, .learning-menu,
+  .community-section, .site-footer, .hero-vignette {
+    box-shadow: none;
+    background-image: none;
+  }
+
+  a { color: #000; text-decoration: underline; }
+  a[href^="http"]:not([href*="kwanjenga"])::after { content: " (" attr(href) ")"; }
+
+  section { page-break-before: auto; }
+  h2 { page-break-after: avoid; }
+  .stage-card, .news-card, .life-voices, .life-chess, .next-step { page-break-inside: avoid; }
+}

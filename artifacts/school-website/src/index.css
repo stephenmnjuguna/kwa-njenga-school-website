@@ -65,8 +65,13 @@ button:focus-visible {
   background: #f1c75d;
   color: #193c3c;
 }
-section[id] {
-  scroll-margin-top: 96px;
+:where(section[id], [id]) {
+  scroll-margin-top: 99px;
+}
+@media (max-width: 700px) {
+  :where(section[id], [id]) {
+    scroll-margin-top: 93px;
+  }
 }
 .site-shell {
   width: 100%;
