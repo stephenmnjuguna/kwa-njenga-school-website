@@ -16,7 +16,7 @@
   --color-secondary-foreground: #fffaf1;
   --color-muted: #e9e0d1;
   --color-muted-foreground: #4b6766;
-  --color-accent: #f1c75d;
+  --color-accent: var(--gold-soft);
   --color-accent-foreground: #193c3c;
   --font-sans: "Manrope", Arial, sans-serif;
   --font-serif: "Instrument Serif", Georgia, serif;
@@ -62,11 +62,16 @@ button:focus-visible {
   outline-offset: 2px;
 }
 ::selection {
-  background: #f1c75d;
+  background: var(--gold);
   color: #193c3c;
 }
-section[id] {
-  scroll-margin-top: 96px;
+:where(section[id], [id]) {
+  scroll-margin-top: 99px;
+}
+@media (max-width: 700px) {
+  :where(section[id], [id]) {
+    scroll-margin-top: 93px;
+  }
 }
 .site-shell {
   width: 100%;
@@ -89,7 +94,7 @@ section[id] {
   font-size: 11px;
   line-height: 1.5;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
+  letter-spacing: .1em;
   font-weight: 500;
 }
 .section {
@@ -108,6 +113,7 @@ section[id] {
   top: 8px;
   left: 8px;
   z-index: 100;
+  border-radius: 8px;
   transform: translateY(-180%);
   padding: 12px 18px;
   background: #193c3c;
@@ -140,7 +146,7 @@ section[id] {
   height: 39px;
   display: grid;
   place-items: center;
-  background: #f1c75d;
+  background: var(--gold);
   border-radius: 50%;
 }
 .brand-mark span {
@@ -307,12 +313,13 @@ section[id] {
   align-items: center;
   font-size: 12px;
   font-weight: 800;
-  border-bottom: 1px solid #193c3c;
-  padding-bottom: 5px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-color: currentColor;
 }
 .text-link:hover {
   color: #9a482f;
-  border-color: #9a482f;
+  text-decoration-color: #9a482f;
 }
 .hero-visual {
   min-width: 0;
@@ -339,7 +346,7 @@ section[id] {
   width: 29%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: #f5cf6a;
+  background: var(--gold);
   top: 8%;
   right: 11%;
   box-shadow: 0 0 0 24px #f4d58d40;
@@ -507,7 +514,7 @@ section[id] {
   font:
     11px/1.4 "DM Mono",
     monospace;
-  color: #f1c75d;
+  color: var(--gold-soft);
   padding-top: 4px;
 }
 .step-main {
@@ -534,7 +541,7 @@ section[id] {
   display: inline-flex;
   gap: 8px;
   align-items: center;
-  color: #f1c75d;
+  color: var(--gold-soft);
   font-size: 11px;
   font-weight: 800;
 }
@@ -628,7 +635,7 @@ section[id] {
   padding: clamp(24px, 2.5vw, 39px);
 }
 .pathway-sun {
-  background: #f1ca62;
+  background: var(--gold);
 }
 .pathway-cream {
   background: #f8f3e9;
@@ -734,7 +741,7 @@ section[id] {
   gap: 10%;
 }
 .visit-grid .eyebrow {
-  color: #f1c75d;
+  color: var(--gold-soft);
 }
 .visit-grid h2 {
   max-width: 650px;
@@ -747,7 +754,7 @@ section[id] {
   margin: 32px 0 27px;
 }
 .button-light {
-  background: #f1ca62;
+  background: var(--gold);
   color: #193c3c;
 }
 .button-light:hover {
@@ -767,7 +774,7 @@ section[id] {
   border-bottom: 1px solid #ffffff40;
 }
 .visit-list span {
-  color: #f1c75d;
+  color: var(--gold-soft);
   font:
     11px/1.5 "DM Mono",
     monospace;
@@ -834,7 +841,7 @@ section[id] {
   line-height: 1.1;
 }
 .contact-section {
-  background: #f1ca62;
+  background: var(--gold);
 }
 .contact-grid {
   display: grid;
@@ -886,7 +893,7 @@ section[id] {
   letter-spacing: -0.04em;
 }
 .footer-brand span {
-  color: #f1ca62;
+  color: var(--gold-soft);
 }
 .footer-grid p {
   font:
@@ -904,7 +911,7 @@ section[id] {
 }
 .footer-grid nav a:hover,
 .footer-bottom a:hover {
-  color: #f1ca62;
+  color: var(--gold-soft);
 }
 .footer-bottom {
   display: flex;
@@ -970,13 +977,13 @@ section[id] {
     font:
       10px/1 "DM Mono",
       monospace;
-    color: #f1ca62;
-  }
-  .mobile-nav a svg {
+    color: var(--gold-soft);
+}
+.mobile-nav a svg {
     margin-left: auto;
   }
   .mobile-nav .mobile-nav-contact {
-    background: #f1ca62;
+    background: var(--gold);
     color: #193c3c;
     margin-top: 20px;
     border: 0;
@@ -1303,7 +1310,7 @@ section[id] {
 .hero-eyebrow,
 .hero h1 em,
 .hero-period {
-  color: #f1ca62;
+  color: var(--gold-soft);
 }
 .hero-eyebrow .eyebrow-rule {
   background: currentColor;
@@ -1327,11 +1334,11 @@ section[id] {
 }
 .hero .text-link {
   color: #fffaf1;
-  border-color: #fffaf1;
+  text-decoration-color: #fffaf1;
 }
 .hero .text-link:hover {
-  color: #f1ca62;
-  border-color: #f1ca62;
+  color: var(--gold-soft);
+  text-decoration-color: var(--gold-soft);
 }
 .hero-bottom {
   display: flex;
@@ -1351,7 +1358,7 @@ section[id] {
   letter-spacing: .055em;
 }
 .hero-caption-index {
-  color: #f1ca62;
+  color: var(--gold-soft);
   white-space: nowrap;
 }
 .hero-motion-toggle {
@@ -1372,8 +1379,8 @@ section[id] {
 }
 .hero-motion-toggle:focus-visible { outline: 3px solid #145fa6; outline-offset: 2px; }
 .hero-motion-toggle:hover {
-  background: #f1ca62;
-  border-color: #f1ca62;
+  background: var(--gold);
+  border-color: var(--gold);
   color: #193c3c;
 }
 .hero-footer {

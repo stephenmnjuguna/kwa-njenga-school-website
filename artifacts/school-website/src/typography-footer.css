@@ -24,9 +24,10 @@ h1, h2, h3 { text-wrap: balance; }
   font-size: var(--type-body); line-height: 1.8;
 }
 .welcome-copy .welcome-lead { font-size: clamp(20px, 1.6vw, 23px); }
+.welcome-copy > p:not(.eyebrow):not(.welcome-lead) { max-width: 62ch; line-height: 1.75; }
 .article-body > p:not(.eyebrow) { font-size: clamp(17px, 1.3vw, 19px); line-height: 1.85; }
 .eyebrow, .section-label, .news-copy .eyebrow, .stage-alias {
-  font-size: 12px; line-height: 1.6; letter-spacing: .07em;
+  font-size: 12px; line-height: 1.6; letter-spacing: .1em;
 }
 .news-copy .story-date { text-transform: none; letter-spacing: 0; font-size: var(--type-small); }
 .school-image figcaption, .editorial-photo figcaption, .news-card .school-image figcaption,
@@ -38,7 +39,7 @@ h1, h2, h3 { text-wrap: balance; }
 .breadcrumb, .activity-navigation, .life-end { font-size: var(--type-small); }
 
 /* Retain the split contact composition, with readable labels and quieter links. */
-.visit-contact .eyebrow { font-size: 12px; letter-spacing: .07em; }
+.visit-contact .eyebrow { font-size: 12px; letter-spacing: .1em; }
 .visit-contact-title { font-size: var(--type-section); line-height: 1.1; }
 .visit-contact-intro { font-size: 16px; line-height: 1.8; }
 .visit-contact-details dt { font-size: 13px; letter-spacing: .02em; }
@@ -82,4 +83,38 @@ h1, h2, h3 { text-wrap: balance; }
 }
 @media (max-width: 359px) {
   .visit-contact-links { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media print {
+  .site-header,
+  .desktop-nav,
+  .mobile-nav,
+  .menu-toggle,
+  .header-action,
+  .skip-link,
+  .hero-motion-toggle,
+  .hero-shot,
+  .hero-light,
+  .next-step,
+  .footer-grid nav,
+  .button {
+    display: none;
+  }
+
+  html, body { background: #fff; color: #000; }
+  h1, h2, h3, h4, h5, h6 { color: #000; }
+
+  .news-card, .life-voices, .life-chess, .next-step, .stage-card,
+  .visit-map-panel, .visit-map-marker, .learning-menu,
+  .community-section, .site-footer, .hero-vignette {
+    box-shadow: none;
+    background-image: none;
+  }
+
+  a { color: #000; text-decoration: underline; }
+  a[href^="http"]:not([href*="kwanjenga"])::after { content: " (" attr(href) ")"; }
+
+  section { page-break-before: auto; }
+  h2 { page-break-after: avoid; }
+  .stage-card, .news-card, .life-voices, .life-chess, .next-step { page-break-inside: avoid; }
 }

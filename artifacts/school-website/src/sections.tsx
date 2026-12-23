@@ -70,8 +70,7 @@ export function Welcome() {
             height={media.classrooms2025.height}
           />
           <figcaption>
-            <span>Space to grow / 2025</span>
-            <span>School photograph / U.S. Embassy Nairobi / DVIDS</span>
+            <span>Kwa Njenga Primary School, 2025 · Photo: U.S. Embassy Nairobi / DVIDS</span>
           </figcaption>
         </figure>
       </div>
@@ -87,7 +86,10 @@ export function Learning() {
       aria-labelledby="learning-title"
     >
       <div className="container-wide">
-        <h2 id="learning-title" className="display section-title explore-heading">Explore Our School</h2>
+        <div className="learning-heading">
+          <p className="eyebrow section-label">Learning stages</p>
+          <h2 id="learning-title" className="display section-title explore-heading">Explore Our School</h2>
+        </div>
         <div className="stage-list">
           {learningStages.map((stage, index) => (
             <article
@@ -108,13 +110,9 @@ export function Learning() {
                     height={stage.image.height}
                   />
                 </picture>
+                <p className="stage-alias">{stage.alias}</p>
               </div>
               <div className="stage-content">
-                <small className="media-note">
-                  Illustrative learning scene
-                </small>
-
-                <p className="stage-alias">{stage.alias}</p>
                 <h3 className="display">{stage.name}</h3>
                 {stage.gradeRange && (
                   <p className="stage-grade">{stage.gradeRange}</p>
@@ -220,12 +218,11 @@ export function SchoolLife() {
         </div>
         <div className="life-stories">
           <article className="life-voices" style={{ ['--i' as string]: 0 }}>
-            <SchoolImage
-              image={activityMedia.voices}
-              caption="Generated performance illustration; not a photograph of music-festival participation."
-            />
+            <div className="life-media">
+              <SchoolImage image={activityMedia.voices} />
+              <p className="life-alias">Music, poetry & drama</p>
+            </div>
             <div className="life-story-copy">
-              <p className="eyebrow">Music, poetry & drama</p>
               <h3 className="display">Finding Our Voices</h3>
               <p>
                 From a shared rhythm to a spoken poem, music and drama give
@@ -237,12 +234,11 @@ export function SchoolLife() {
             </div>
           </article>
           <article className="life-chess" style={{ ['--i' as string]: 1 }}>
-            <SchoolImage
-              image={activityMedia.chess}
-              caption="Generated chess illustration; not a photograph of the school's 2026 initiative."
-            />
+            <div className="life-media">
+              <SchoolImage image={activityMedia.chess} />
+              <p className="life-alias">Chess & strategic thinking</p>
+            </div>
             <div className="life-story-copy">
-              <p className="eyebrow">Chess & strategic thinking</p>
               <h3 className="display">
                 Thinking Ahead, One Move at a Time
               </h3>

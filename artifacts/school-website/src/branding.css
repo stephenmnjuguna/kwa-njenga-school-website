@@ -5,6 +5,7 @@
   --school-sky: #e6f1fa;
   --ivory: #f8f5ec;
   --gold: #f2c451;
+  --gold-soft: #edcc7d;
   --teal: #163f43;
   --ink: var(--navy);
 }
@@ -34,12 +35,12 @@
 .hero-motion-toggle:hover { background: var(--gold); color: var(--navy); }
 .learning-section .section-topline { display: block; text-align: center; margin-bottom: 18px; }
 .learning-section .section-topline p:last-child { margin-top: 8px; }
-.learning-heading { display: block; text-align: center; }
+.learning-heading { display: block; text-align: left; }
 .learning-heading > p { max-width: 550px; margin: 20px auto 0; }
 .learning-heading h2, .community-heading h2 { font-size: clamp(34px, 4vw, 54px); line-height: 1.12; }
 .community-section { background: var(--school-sky); }
 .learning-section .eyebrow, .community-heading .eyebrow { color: var(--school-blue); }
-.community-heading { display: flex; flex-direction: column; text-align: center; align-items: center; gap: 16px; max-width: 800px; margin: 0 auto var(--space-heading); }
+.community-heading { display: block; text-align: left; max-width: 1080px; margin-inline: auto; margin-bottom: 28px; }
 .community-heading h2, .community-heading p { margin: 0; }
 .community-heading .underlined-link { margin-top: 0; }
 .story-grid, .story-grid.compact { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
@@ -49,7 +50,7 @@
 .news-card .school-image img { object-position: center 35%; }
 .news-card .school-image figcaption { font-size: 11px; padding: 10px 22px 0; }
 .news-copy { padding: 24px; }
-.news-copy .eyebrow { font-size: 10px; line-height: 1.7; letter-spacing: .05em; color: var(--school-blue); }
+.news-copy .eyebrow { font-size: 10px; line-height: 1.7; letter-spacing: .1em; color: var(--school-blue); }
 .news-copy h3 { font-size: clamp(26px, 2.5vw, 34px); line-height: 1.15; margin: 14px 0; }
 .news-featured h3 { font-size: clamp(34px, 3.5vw, 48px); }
 .news-copy .underlined-link { margin-top: 16px; }

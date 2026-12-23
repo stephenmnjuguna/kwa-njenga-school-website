@@ -25,7 +25,7 @@ body {
 .story-kicker {
   font-family: "Manrope", Arial, sans-serif;
   font-size: 12px;
-  letter-spacing: 0.09em;
+  letter-spacing: .1em;
 }
 p {
   text-wrap: pretty;
@@ -56,16 +56,16 @@ p {
 }
 .desktop-nav a:hover,
 .desktop-nav a[aria-current] {
-  border-color: #e8c66a;
+  border-color: var(--gold-soft);
 }
 .header-action {
-  border: 1px solid #e8c66a;
-  border-radius: 3px;
+  border: 1px solid var(--gold-soft);
+  border-radius: 8px;
   color: #fff;
   padding: 12px 16px;
 }
 .header-action:hover {
-  background: #e8c66a;
+  background: var(--gold-soft);
   color: var(--teal);
 }
 .learning-disclosure {
@@ -88,6 +88,7 @@ p {
   min-width: 245px;
   background: var(--ivory);
   color: var(--teal);
+  border-radius: 12px;
   box-shadow: 0 12px 25px #0a263330;
   padding: 12px 24px;
 }
@@ -98,7 +99,7 @@ p {
 .menu-toggle {
   border-color: #ffffff80;
   color: white;
-  border-radius: 3px;
+  border-radius: 8px;
 }
 .mobile-nav {
   background: var(--school-blue);
@@ -120,7 +121,7 @@ p {
 }
 #mobile-learning {
   padding-left: 18px;
-  border-left: 2px solid #e8c66a;
+  border-left: 2px solid var(--gold-soft);
 }
 #mobile-learning a {
   font-size: 19px;
@@ -190,7 +191,7 @@ p {
   font-size: 14px;
 }
 .button {
-  border-radius: 3px;
+  border-radius: 8px;
 }
 .underlined-link,
 .stage-link {
@@ -240,10 +241,6 @@ p {
   gap: 24px;
   padding-top: 24px;
 }
-.stage-media {
-  height: auto;
-  aspect-ratio: 4/3;
-}
 .stage-media img {
   object-position: center 38%;
 }
@@ -292,8 +289,8 @@ p {
   color: #e2e9e6;
 }
 .action-intro .underlined-link {
-  border-color: #e8c66a;
-  color: #e8c66a;
+  border-color: var(--gold-soft);
+  color: var(--gold-soft);
 }
 .school-image {
   margin: 0;
@@ -363,6 +360,8 @@ p {
 .news-card {
   background: var(--ivory);
   min-width: 0;
+  border-radius: 16px;
+  overflow: hidden;
 }
 .news-card .school-image img {
   aspect-ratio: 3/2;
@@ -449,7 +448,7 @@ p {
   font-size: 19px;
 }
 .page-hero .school-image img {
-  aspect-ratio: 3/2;
+  aspect-ratio: 16/9;
   object-position: center 35%;
 }
 .text-only {
@@ -519,6 +518,8 @@ p {
   background: var(--teal);
   color: var(--ivory);
   padding-block: var(--space-section);
+  border-radius: 16px;
+  overflow: hidden;
 }
 .next-step .container-wide {
   display: flex;
