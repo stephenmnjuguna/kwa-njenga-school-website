@@ -240,10 +240,6 @@ p {
   gap: 24px;
   padding-top: 24px;
 }
-.stage-media {
-  height: auto;
-  aspect-ratio: 4/3;
-}
 .stage-media img {
   object-position: center 38%;
 }

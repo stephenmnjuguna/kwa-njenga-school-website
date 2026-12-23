@@ -86,7 +86,12 @@ export function Learning() {
       aria-labelledby="learning-title"
     >
       <div className="container-wide">
-        <h2 id="learning-title" className="display section-title explore-heading">Explore Our School</h2>
+        <div className="learning-heading">
+          <p className="eyebrow section-label">Learning stages</p>
+          <h2 id="learning-title" className="display section-title explore-heading">Explore Our School</h2>
+          <p className="learning-intro">Three stages, one journey — from first steps in ECDE to growing independence in Junior School.</p>
+          <p className="learning-provenance">Images on this page are illustrative — not photographs of Kwa Njenga School.</p>
+        </div>
         <div className="stage-list">
           {learningStages.map((stage, index) => (
             <article
@@ -107,13 +112,9 @@ export function Learning() {
                     height={stage.image.height}
                   />
                 </picture>
+                <p className="stage-alias">{stage.alias}</p>
               </div>
               <div className="stage-content">
-                <small className="media-note">
-                  Illustrative learning scene
-                </small>
-
-                <p className="stage-alias">{stage.alias}</p>
                 <h3 className="display">{stage.name}</h3>
                 {stage.gradeRange && (
                   <p className="stage-grade">{stage.gradeRange}</p>
