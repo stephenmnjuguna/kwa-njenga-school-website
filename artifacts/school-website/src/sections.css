@@ -397,9 +397,6 @@
   align-items: end;
   margin-bottom: 55px;
 }
-.life-heading .eyebrow {
-  grid-column: 1 / -1;
-}
 .life-heading h2 {
   max-width: 800px;
   margin-top: 12px;

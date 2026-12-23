@@ -204,11 +204,11 @@ button:focus-visible {
   background: var(--ivory);
 }
 .life-heading {
-  grid-template-columns: 1.35fr 1fr;
-  gap: 12px var(--space-composition);
-  margin-bottom: var(--space-heading);
-  max-width: 1080px;
+  display: block;
+  text-align: left;
+  max-width: 960px;
   margin-inline: auto;
+  margin-bottom: 28px;
 }
 .life-heading h2 {
   margin: 0;
@@ -216,7 +216,8 @@ button:focus-visible {
 .life-heading > p:last-child {
   color: #435570;
   font-size: 16px;
-  max-width: 420px;
+  max-width: 62ch;
+  margin: 8px 0 0;
 }
 .life-play {
   display: grid;
@@ -258,7 +259,7 @@ button:focus-visible {
 }
 @media (min-width: 701px) {
   .life-chess { margin-top: 0; padding-top: 0; }
-  .life-stories { max-width: 1080px; margin-inline: auto; }
+  .life-stories { max-width: 960px; margin-inline: auto; }
   .life-voices .school-image img { aspect-ratio: 4 / 3; }
   .life-chess .school-image img { aspect-ratio: 4 / 3; }
 }
