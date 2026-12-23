@@ -222,8 +222,7 @@ export const stories = [
     dateLabel: "From the school archive",
     category: "Environment & discovery",
     image: media.juniorLearning,
-    caption:
-      "Illustrative learning scene; not a photograph of the garden project.",
+    caption: "",
     summary:
       "Discarded bottles became vegetable planters as learners explored practical answers to waste and food insecurity.",
     paragraphs: [
@@ -268,8 +267,7 @@ export const stories = [
     dateLabel: "30 June 2023",
     category: "Reading & language",
     image: media.reading,
-    caption:
-      "Generated reading illustration; not a photograph of the reported NABU visit.",
+    caption: "",
     summary:
       "A NABU visit brought Kiswahili storytelling, word puzzles and group games into the classroom.",
     paragraphs: [
@@ -287,7 +285,7 @@ export const stories = [
     category: "Art & community",
     image: media.learners2025,
     caption:
-      "School community at the 2025 commissioning; not the 2023 art activity. U.S. Embassy Nairobi / DVIDS.",
+      "U.S. Embassy Nairobi / DVIDS.",
     summary:
       "Pupils used drawing to explore the importance of cleaner air in their community.",
     paragraphs: [

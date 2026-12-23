@@ -339,6 +339,8 @@ button:focus-visible {
 .story-grid,
 .story-grid.compact {
   gap: 28px;
+  max-width: 1080px;
+  margin-inline: auto;
 }
 .news-card {
   display: flex;
@@ -395,7 +397,7 @@ button:focus-visible {
   padding: 28px;
 }
 .news-featured .school-image img {
-  aspect-ratio: 1.9;
+  aspect-ratio: 2.1;
 }
 .page-hero h1 {
   font-size: clamp(42px, 5.1vw, 72px);
