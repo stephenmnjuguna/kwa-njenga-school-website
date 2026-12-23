@@ -218,12 +218,11 @@ export function SchoolLife() {
         </div>
         <div className="life-stories">
           <article className="life-voices" style={{ ['--i' as string]: 0 }}>
-            <SchoolImage
-              image={activityMedia.voices}
-              caption="Generated performance illustration; not a photograph of music-festival participation."
-            />
+            <div className="life-media">
+              <SchoolImage image={activityMedia.voices} />
+              <p className="life-alias">Music, poetry & drama</p>
+            </div>
             <div className="life-story-copy">
-              <p className="eyebrow">Music, poetry & drama</p>
               <h3 className="display">Finding Our Voices</h3>
               <p>
                 From a shared rhythm to a spoken poem, music and drama give
@@ -235,12 +234,11 @@ export function SchoolLife() {
             </div>
           </article>
           <article className="life-chess" style={{ ['--i' as string]: 1 }}>
-            <SchoolImage
-              image={activityMedia.chess}
-              caption="Generated chess illustration; not a photograph of the school's 2026 initiative."
-            />
+            <div className="life-media">
+              <SchoolImage image={activityMedia.chess} />
+              <p className="life-alias">Chess & strategic thinking</p>
+            </div>
             <div className="life-story-copy">
-              <p className="eyebrow">Chess & strategic thinking</p>
               <h3 className="display">
                 Thinking Ahead, One Move at a Time
               </h3>
