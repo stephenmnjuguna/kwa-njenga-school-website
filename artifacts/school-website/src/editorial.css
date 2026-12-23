@@ -82,7 +82,7 @@ button:focus-visible {
 }
 .welcome-photo {
   position: relative;
-  align-self: start;
+  align-self: center;
 }
 .welcome-photo img {
   aspect-ratio: 5 / 4;
