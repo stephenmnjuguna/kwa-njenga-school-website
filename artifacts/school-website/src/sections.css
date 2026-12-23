@@ -103,7 +103,7 @@
   background: var(--school-sky);
 }
 .learning-heading {
-  margin-bottom: 60px;
+  margin-bottom: 32px;
 }
 .learning-heading h2 {
   max-width: 760px;
@@ -117,15 +117,17 @@
 }
 .learning-heading p.learning-intro {
   max-width: 62ch;
-  margin: 14px auto 0;
+  margin: 8px auto 0;
   color: inherit;
   font-size: 1.05em;
   line-height: 1.6;
 }
-.learning-heading p.learning-provenance {
+.learning-footnote {
+  max-width: 62ch;
+  margin: 24px auto 0;
+  text-align: center;
   font-size: 12px;
-  color: rgba(20, 44, 78, .7);
-  margin-top: 10px;
+  color: rgba(25, 60, 60, .72);
 }
 .stage-list {
   display: grid;
@@ -249,7 +251,7 @@
   z-index: 2;
   margin: 0;
   font-family: "DM Mono", monospace;
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: .14em;
   text-transform: uppercase;
   color: #f8f5ec;

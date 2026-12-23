@@ -90,7 +90,6 @@ export function Learning() {
           <p className="eyebrow section-label">Learning stages</p>
           <h2 id="learning-title" className="display section-title explore-heading">Explore Our School</h2>
           <p className="learning-intro">Three stages, one journey — from first steps in ECDE to growing independence in Junior School.</p>
-          <p className="learning-provenance">Images on this page are illustrative — not photographs of Kwa Njenga School.</p>
         </div>
         <div className="stage-list">
           {learningStages.map((stage, index) => (
@@ -139,6 +138,7 @@ export function Learning() {
             </article>
           ))}
         </div>
+        <p className="learning-footnote">Images on this page are illustrative — not photographs of Kwa Njenga School.</p>
       </div>
     </section>
   );

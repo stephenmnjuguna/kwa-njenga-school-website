@@ -35,7 +35,7 @@
 .visit-contact-links svg { flex-shrink: 0; color: var(--school-blue); }
 .visit-contact a { transition: color .18s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
 .visit-contact a:hover { color: var(--school-blue); }
-.visit-map-panel { min-width: 0; background: var(--navy); color: #fff; border-top: 3px solid var(--gold); box-shadow: 0 18px 44px #142c4e0d; scroll-margin-top: 110px; }
+.visit-map-panel { min-width: 0; background: var(--navy); color: #fff; border-top: 3px solid var(--gold); border-radius: 16px; overflow: hidden; box-shadow: 0 18px 44px #142c4e0d; scroll-margin-top: 110px; }
 .visit-map-top { min-height: 56px; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .visit-map-top .eyebrow { color: var(--gold-soft); font-size: 10px; }
 .visit-map-top > span:last-child { font-size: 11px; color: #d6e1ef; }
