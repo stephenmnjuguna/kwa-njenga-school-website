@@ -70,8 +70,7 @@ export function Welcome() {
             height={media.classrooms2025.height}
           />
           <figcaption>
-            <span>Space to grow / 2025</span>
-            <span>School photograph / U.S. Embassy Nairobi / DVIDS</span>
+            <span>Kwa Njenga Primary School, 2025 · Photograph: U.S. Embassy Nairobi / DVIDS</span>
           </figcaption>
         </figure>
       </div>

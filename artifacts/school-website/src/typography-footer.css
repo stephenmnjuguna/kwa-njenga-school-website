@@ -24,6 +24,7 @@ h1, h2, h3 { text-wrap: balance; }
   font-size: var(--type-body); line-height: 1.8;
 }
 .welcome-copy .welcome-lead { font-size: clamp(20px, 1.6vw, 23px); }
+.welcome-copy > p:not(.eyebrow):not(.welcome-lead) { max-width: 62ch; line-height: 1.75; }
 .article-body > p:not(.eyebrow) { font-size: clamp(17px, 1.3vw, 19px); line-height: 1.85; }
 .eyebrow, .section-label, .news-copy .eyebrow, .stage-alias {
   font-size: 12px; line-height: 1.6; letter-spacing: .1em;

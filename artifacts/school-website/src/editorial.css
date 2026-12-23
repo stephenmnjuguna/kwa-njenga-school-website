@@ -85,7 +85,7 @@ button:focus-visible {
   align-self: start;
 }
 .welcome-photo img {
-  aspect-ratio: 1.23;
+  aspect-ratio: 5 / 4;
   object-position: 50% 52%;
 }
 .editorial-photo figcaption {
@@ -618,7 +618,7 @@ button:focus-visible {
     font-size: clamp(37px, 10.2vw, 54px);
   }
   .welcome-photo img {
-    aspect-ratio: 1.2;
+    aspect-ratio: 4 / 3;
   }
   .stage-list {
     grid-template-columns: minmax(0, 1fr);
